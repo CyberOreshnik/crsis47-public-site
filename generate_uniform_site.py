@@ -120,7 +120,7 @@ def detail_case(c,lang):
  if c['purchase_url']:
   body+='<p>'+escape(T('English professional edition · Digital download',lang))+' · '+price_label(c)+' USD</p><a class="button" href="'+c['purchase_url']+'">'+escape(T('View professional edition on Payhip',lang))+'</a><p class="detail-note">'+escape(T('Purchase and download through Payhip. Product language, included files and any applicable taxes are stated there.',lang))+'</p>'
  else:
-  body+='<p class="detail-note">'+escape(T('This edition is in development or editorial review. It is not yet offered for purchase.',lang))+'</p>'
+  body+='<p class="detail-note">'+escape(T(c.get('availability_note','This edition is in development or editorial review. It is not yet offered for purchase.'),lang))+'</p>'
  visual='<div class="case-cover-frame detail-case-cover"><img class="case-cover" src="'+asset(c['cover'])+'" alt="'+escape(T(c['title'],lang))+'"></div>' if c['cover'] else ''
  return '<section class="wrap detail-page" id="case-studies">'+back+'<div class="case-detail-layout"><div>'+title+body+'</div>'+visual+'</div><div class="detail-tools"><a class="button secondary" href="'+loc(lang,'case-studies/')+'">'+escape(T('Browse all case studies',lang))+'</a></div></section>'
 def standalone(name,lang):
@@ -197,7 +197,7 @@ def main():
    redirect(S/prefix/old,loc(lang))
  redirect(S/'404.html',loc('en'))
  public= S/'uniform';public.mkdir(exist_ok=True)
- for name in ['site.css','site.js','faa-premium-cover.png','case005.jpg']:
+ for name in ['site.css','site.js','faa-premium-cover.png','case005.jpg','case006.webp']:
   (public/name).write_bytes((U/name).read_bytes());output['uniform/'+name]=hashlib.sha256((public/name).read_bytes()).hexdigest()
  manifest={'version':'uniform-catalog-1','languages':[c for c,_ in LANGS],'books':len(CAT['books']),'cases':len(CAT['cases']),'files':output}
  (S/'uniform-manifest.json').write_text(json.dumps(manifest,indent=2),encoding='utf8')
