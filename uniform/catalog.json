@@ -2079,11 +2079,12 @@
       "slug": "006-change-healthcare",
       "title": "Change Healthcare — When the Payment System Stops",
       "description": "Cyber disruption, healthcare dependencies, and the operational cost of delayed decisions.",
-      "cover": null,
-      "status": "In development",
+      "cover": "uniform/case006.webp",
+      "status": "Professional edition",
       "purchase_url": null,
       "price_usd": null,
-      "available": false
+      "available": false,
+      "availability_note": "This edition is not yet offered for purchase."
     }
   ]
 }
