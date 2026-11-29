@@ -171,9 +171,9 @@ def main():
     write_page(workspace, Path(workspace).read_text(encoding="utf-8"), hashes)
     sankey_card = (
         '<article class="research-lab-intro">'
-        '<h3>Doctoral Sankey and RTM Package</h3>'
+        '<h3>CRSIS-47 Research Program Sankey</h3>'
         '<p><strong>Original package by Cory Coleman.</strong> Shared with permission.</p>'
-        '<p>Trace how a research question connects to study design, evidence, and analysis.</p>'
+        '<p>Explore how the CRSIS-47 research question connects to progressive evidence, assessment, and review.</p>'
         '<p><a class="button" href="' + BASE + 'research/dr-sankey/">Open Dr. Sankey Workspace</a></p>'
         '</article>'
     )
@@ -193,7 +193,7 @@ def main():
     for page in ("index.html", "research/index.html"):
         html = (SITE / page).read_text(encoding="utf-8")
         html = insert_after(
-            html, r'<details id="division-detail-01">\s*<summary>[^<]*</summary>\s*<p>[^<]*</p>',
+            html, r'<details id="division-detail-04">\s*<summary>[^<]*</summary>\s*<p>[^<]*</p>',
             sankey_card, page,
         )
         html = insert_after(
