@@ -167,8 +167,23 @@ def main():
             html = install_public_source_records(html)
         write_page(path, html, hashes)
 
+    workspace = "research/dr-sankey/index.html"
+    write_page(workspace, Path(workspace).read_text(encoding="utf-8"), hashes)
+    sankey_card = (
+        '<article class="research-lab-intro">'
+        '<h3>Doctoral Sankey and RTM Package</h3>'
+        '<p><strong>Original package by Cory Coleman.</strong> Shared with permission.</p>'
+        '<p>Trace how a research question connects to study design, evidence, and analysis.</p>'
+        '<p><a class="button" href="' + BASE + 'research/dr-sankey/">Open Dr. Sankey Workspace</a></p>'
+        '</article>'
+    )
+
     for page in ("index.html", "research/index.html"):
         html = (SITE / page).read_text(encoding="utf-8")
+        html = insert_after(
+            html, r'<details id="division-detail-01">\s*<summary>[^<]*</summary>\s*<p>[^<]*</p>',
+            sankey_card, page,
+        )
         html, matches = re.subn(
             r'(<details id="division-detail-03">\s*<summary>[^<]*</summary>)[\s\S]*?</details>',
             lambda match: match[1] + intro + '</details>',
