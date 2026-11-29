@@ -197,7 +197,9 @@ def main():
    redirect(S/prefix/old,loc(lang))
  redirect(S/'404.html',loc('en'))
  public= S/'uniform';public.mkdir(exist_ok=True)
- for name in ['site.css','site.js','faa-premium-cover.png','case005.jpg','case006.webp']:
+ # Match the exact Case 007 artwork from the approved private website preview.
+ assert hashlib.sha256((U/'case007.webp').read_bytes()).hexdigest()=='598cc77b4e8834a6d90cf4a8e3c741beee71c86f3446d346e35861dc6906cca8','Case 007 approved cover checksum mismatch'
+ for name in ['site.css','site.js','faa-premium-cover.png','case005.jpg','case006.webp','case007.webp']:
   (public/name).write_bytes((U/name).read_bytes());output['uniform/'+name]=hashlib.sha256((public/name).read_bytes()).hexdigest()
  manifest={'version':'uniform-catalog-1','languages':[c for c,_ in LANGS],'books':len(CAT['books']),'cases':len(CAT['cases']),'files':output}
  (S/'uniform-manifest.json').write_text(json.dumps(manifest,indent=2),encoding='utf8')
