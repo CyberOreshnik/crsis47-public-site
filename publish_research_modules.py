@@ -178,11 +178,27 @@ def main():
         '</article>'
     )
 
+    investigation = "research/computer-security-sankey/index.html"
+    write_page(investigation, Path(investigation).read_text(encoding="utf-8"), hashes)
+    investigation_card = (
+        '<article class="research-lab-intro">'
+        '<h3>CRSIS‑47 Computer-Security Sankey</h3>'
+        '<p><strong>Original Doctoral Sankey and RTM package by Cory Coleman.</strong> Shared with permission.</p>'
+        '<p>Computer-security adaptation by CRSIS‑47 | The Evidence Chamber.</p>'
+        '<p>Follow a fictional incident from first signal through evidence verification and response.</p>'
+        '<p><a class="button" href="' + BASE + 'research/computer-security-sankey/">Open the Computer-Security Sankey</a></p>'
+        '</article>'
+    )
+
     for page in ("index.html", "research/index.html"):
         html = (SITE / page).read_text(encoding="utf-8")
         html = insert_after(
             html, r'<details id="division-detail-01">\s*<summary>[^<]*</summary>\s*<p>[^<]*</p>',
             sankey_card, page,
+        )
+        html = insert_after(
+            html, r'<details id="division-detail-02">\s*<summary>[^<]*</summary>\s*<p>[^<]*</p>',
+            investigation_card, page,
         )
         html, matches = re.subn(
             r'(<details id="division-detail-03">\s*<summary>[^<]*</summary>)[\s\S]*?</details>',
