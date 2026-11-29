@@ -26,7 +26,7 @@ for lang in langs:
  for b in cat['books']:assert (root/prefix/'books'/b['slug']/'index.html').is_file()
  for c in cat['cases']:assert (root/prefix/'case-studies'/c['slug']/'index.html').is_file()
 spec=importlib.util.spec_from_file_location('generator','generate_uniform_site.py');g=importlib.util.module_from_spec(spec);spec.loader.exec_module(g)
-for collection,route,idval in [('cases','case-studies/','007'),('books','books/','06')]:
+for collection,route,idval in [('cases','case-studies/','008'),('books','books/','06')]:
  sample=copy.deepcopy(g.CAT[collection][-1]);sample['id']=idval;sample['slug']='future-catalog-route-check';g.CAT[collection].append(sample)
  assert route+sample['slug']+'/' in g.routes()
  assert sample['slug'] in g.collection('books' if collection=='books' else 'case-studies','en',True)

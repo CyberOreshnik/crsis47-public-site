@@ -2084,6 +2084,17 @@
       "purchase_url": "https://payhip.com/b/8FWvs",
       "price_usd": 5,
       "available": true
+    },
+    {
+      "id": "007",
+      "slug": "007-the-invisible-saboteur",
+      "title": "France — The Invisible Saboteur",
+      "description": "Refrigeration sabotage, cold-chain disruption, and the decision to warn other stores.",
+      "cover": "uniform/case007.webp",
+      "status": "Professional edition",
+      "purchase_url": "https://payhip.com/b/Ctcid",
+      "price_usd": 5,
+      "available": true
     }
   ]
 }
