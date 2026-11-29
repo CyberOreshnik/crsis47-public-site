@@ -2081,10 +2081,9 @@
       "description": "Cyber disruption, healthcare dependencies, and the operational cost of delayed decisions.",
       "cover": "uniform/case006.webp",
       "status": "Professional edition",
-      "purchase_url": null,
-      "price_usd": null,
-      "available": false,
-      "availability_note": "This edition is not yet offered for purchase."
+      "purchase_url": "https://payhip.com/b/8FWvs",
+      "price_usd": 5,
+      "available": true
     }
   ]
 }
