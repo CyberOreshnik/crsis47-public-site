@@ -294,5 +294,49 @@
     "lenses": [
       "Governance"
     ]
+  },
+  {
+    "title": "France — R*311-12",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031370407",
+    "description": "Case Study 007 · Administrative silence constitutes refusal. Administrative access context, not incident evidence.",
+    "status": "Public French government reference",
+    "publication_date": null,
+    "lenses": [
+      "Governance",
+      "Data"
+    ]
+  },
+  {
+    "title": "France — R311-13",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031370409/2026-11-17",
+    "description": "Case Study 007 · One month from receipt by the competent administration. Administrative access context, not incident evidence.",
+    "status": "Public French government reference",
+    "publication_date": null,
+    "lenses": [
+      "Governance",
+      "Data"
+    ]
+  },
+  {
+    "title": "France — R311-15",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031370411/2026-10-08",
+    "description": "Case Study 007 · Two-month period for referral to CADA. Administrative access context, not incident evidence.",
+    "status": "Public French government reference",
+    "publication_date": null,
+    "lenses": [
+      "Governance",
+      "Data"
+    ]
+  },
+  {
+    "title": "France — CADA guidance",
+    "url": "https://www.cada.fr/particulier/quand-et-comment-saisir-la-cada",
+    "description": "Case Study 007 · Referral procedure, deadlines and supporting documents; also explains R343-1. Administrative access context, not incident evidence.",
+    "status": "Public French government reference",
+    "publication_date": null,
+    "lenses": [
+      "Governance",
+      "Data"
+    ]
   }
 ]
