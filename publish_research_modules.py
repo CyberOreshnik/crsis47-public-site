@@ -126,9 +126,9 @@ def install_public_source_records(html):
         if set(entry) != fields:
             raise ValueError("Unexpected government evidence fields")
         url = urlsplit(entry["url"])
-        if (url.scheme != "https" or not url.hostname or not url.hostname.endswith(".gov")
+        if (url.scheme != "https" or not url.hostname or not (url.hostname.endswith(".gov") or url.hostname.endswith(".gouv.fr") or url.hostname in {"cada.fr", "www.cada.fr"})
             or url.username is not None):
-            raise ValueError("Government evidence links must use official HTTPS .gov URLs")
+            raise ValueError("Government evidence links must use official HTTPS government URLs")
         records.append(dict(entry, type="Primary evidence"))
 
     marker = "const records=["
