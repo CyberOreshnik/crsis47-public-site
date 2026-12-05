@@ -306,5 +306,436 @@
       "Data",
       "Technology"
     ]
+  },
+  {
+    "title": "Towards Trustworthy Autonomous Robots: An Explainable AI-Based Decision Framework",
+    "authors": [
+      "Cagri Temel"
+    ],
+    "publisher": "IEEE SoutheastCon",
+    "publication_date": "2026",
+    "doi": "10.1109/SOUTHEASTCON63549.2026.11476455",
+    "url": "https://doi.org/10.1109/SOUTHEASTCON63549.2026.11476455",
+    "access": "unknown",
+    "type": "Article",
+    "topic": "SPI-001 literature discovery; scientific acceptance pending. Conference paper",
+    "lenses": [
+      "Technology",
+      "Governance"
+    ]
+  },
+  {
+    "title": "CT-SAFR: Safe and Interpretable Chain-of-Thought Reasoning for Autonomous Robots: A Multi-Layered Verification Framework for Trustworthy AI-Driven Robotic Decision Making",
+    "authors": [
+      "Cagri Temel"
+    ],
+    "publisher": "IEEE CAI",
+    "publication_date": "2026",
+    "doi": "10.1109/CAI68641.2026.11536646",
+    "url": "https://doi.org/10.1109/CAI68641.2026.11536646",
+    "access": "unknown",
+    "type": "Article",
+    "topic": "SPI-001 literature discovery; scientific acceptance pending. Conference paper",
+    "lenses": [
+      "Technology",
+      "Governance"
+    ]
+  },
+  {
+    "title": "TRACE: Tamper-Resistant Accountability and Cryptographic Evidence for Multi-Agent AI Systems",
+    "authors": [
+      "Bharathwaj Vijayakumar",
+      "Sahana Karamutti Varadaraju",
+      "Lathish Balaji Baskaran"
+    ],
+    "publisher": "IEEE",
+    "publication_date": "2026",
+    "doi": "10.1109/BigDataSecurity69476.2026.00021",
+    "url": "https://doi.org/10.1109/BigDataSecurity69476.2026.00021",
+    "access": "unknown",
+    "type": "Article",
+    "topic": "SPI-001 literature discovery; scientific acceptance pending. Conference paper",
+    "lenses": [
+      "Technology",
+      "Governance"
+    ]
+  },
+  {
+    "title": "TRACE: Runtime Governance, Containment, and Evidence for Autonomous AI Agent Operations",
+    "authors": [
+      "Elias Calboreanu"
+    ],
+    "publisher": "IEEE Access",
+    "publication_date": "2026",
+    "doi": "10.1109/ACCESS.2026.3733578",
+    "url": "https://doi.org/10.1109/ACCESS.2026.3733578",
+    "access": "unknown",
+    "type": "Article",
+    "topic": "SPI-001 literature discovery; scientific acceptance pending. Journal article",
+    "lenses": [
+      "Technology",
+      "Governance"
+    ]
+  },
+  {
+    "title": "Secure audit logs to support computer forensics",
+    "authors": [
+      "Bruce Schneier",
+      "John Kelsey"
+    ],
+    "publisher": "ACM",
+    "publication_date": "1999",
+    "doi": "10.1145/317087.317089",
+    "url": "https://doi.org/10.1145/317087.317089",
+    "access": "unknown",
+    "type": "Article",
+    "topic": "SPI-001 literature discovery; scientific acceptance pending. Journal article",
+    "lenses": [
+      "Technology",
+      "Governance"
+    ]
+  },
+  {
+    "title": "Enforceable security policies",
+    "authors": [
+      "Fred B. Schneider"
+    ],
+    "publisher": "ACM",
+    "publication_date": "2000",
+    "doi": "10.1145/353323.353382",
+    "url": "https://doi.org/10.1145/353323.353382",
+    "access": "unknown",
+    "type": "Article",
+    "topic": "SPI-001 literature discovery; scientific acceptance pending. Journal article",
+    "lenses": [
+      "Technology",
+      "Governance"
+    ]
+  },
+  {
+    "title": "The protection of information in computer systems",
+    "authors": [
+      "Jerome H. Saltzer",
+      "Michael D. Schroeder"
+    ],
+    "publisher": "IEEE",
+    "publication_date": "1975",
+    "doi": "10.1109/PROC.1975.9939",
+    "url": "https://doi.org/10.1109/PROC.1975.9939",
+    "access": "unknown",
+    "type": "Article",
+    "topic": "SPI-001 literature discovery; scientific acceptance pending. Journal article",
+    "lenses": [
+      "Technology",
+      "Governance"
+    ]
+  },
+  {
+    "title": "How to time-stamp a digital document",
+    "authors": [
+      "Stuart Haber",
+      "W. Scott Stornetta"
+    ],
+    "publisher": "Journal of Cryptology",
+    "publication_date": "1991",
+    "doi": "10.1007/BF00196791",
+    "url": "https://doi.org/10.1007/BF00196791",
+    "access": "unknown",
+    "type": "Article",
+    "topic": "SPI-001 literature discovery; scientific acceptance pending. Journal article",
+    "lenses": [
+      "Technology",
+      "Governance"
+    ]
+  },
+  {
+    "title": "A digital signature based on a conventional encryption function",
+    "authors": [
+      "Ralph C. Merkle"
+    ],
+    "publisher": "Springer",
+    "publication_date": "1988",
+    "doi": "10.1007/3-540-48184-2_32",
+    "url": "https://doi.org/10.1007/3-540-48184-2_32",
+    "access": "unknown",
+    "type": "Article",
+    "topic": "SPI-001 literature discovery; scientific acceptance pending. Conference paper",
+    "lenses": [
+      "Technology",
+      "Governance"
+    ]
+  },
+  {
+    "title": "The case of the fake Picasso: Preventing history forgery with secure provenance",
+    "authors": [
+      "Ragib Hasan",
+      "Radu Sion",
+      "Marianne Winslett"
+    ],
+    "publisher": "USENIX FAST",
+    "publication_date": "2009",
+    "doi": "",
+    "url": "https://www.usenix.org/legacy/events/fast09/tech/full_papers/hasan/hasan.pdf",
+    "access": "unknown",
+    "type": "Article",
+    "topic": "SPI-001 literature discovery; scientific acceptance pending. Conference paper",
+    "lenses": [
+      "Technology",
+      "Governance"
+    ]
+  },
+  {
+    "title": "Efficient data structures for tamper-evident logging",
+    "authors": [
+      "Scott A. Crosby",
+      "Dan S. Wallach"
+    ],
+    "publisher": "USENIX Security",
+    "publication_date": "2009",
+    "doi": "",
+    "url": "https://www.usenix.org/legacy/event/sec09/tech/full_papers/crosby.pdf",
+    "access": "unknown",
+    "type": "Article",
+    "topic": "SPI-001 literature discovery; scientific acceptance pending. Conference paper",
+    "lenses": [
+      "Technology",
+      "Governance"
+    ]
+  },
+  {
+    "title": "PeerReview: Practical accountability for distributed systems",
+    "authors": [
+      "Andreas Haeberlen",
+      "Petr Kouznetsov",
+      "Peter Druschel"
+    ],
+    "publisher": "ACM SOSP",
+    "publication_date": "2007",
+    "doi": "10.1145/1294261.1294279",
+    "url": "https://doi.org/10.1145/1294261.1294279",
+    "access": "unknown",
+    "type": "Article",
+    "topic": "SPI-001 literature discovery; scientific acceptance pending. Conference paper",
+    "lenses": [
+      "Technology",
+      "Governance"
+    ]
+  },
+  {
+    "title": "Keeping Authorities Honest or Bust with Decentralized Witness Cosigning",
+    "authors": [
+      "Ewa Syta",
+      "Iulia Tamas",
+      "Dylan Visher",
+      "David I. Wolinsky",
+      "Philipp Jovanovic",
+      "Linh Gasser",
+      "Nicolas Gailly",
+      "Ismail Khoffi",
+      "Bryan Ford"
+    ],
+    "publisher": "IEEE",
+    "publication_date": "2016",
+    "doi": "10.1109/SP.2016.38",
+    "url": "https://doi.org/10.1109/SP.2016.38",
+    "access": "unknown",
+    "type": "Article",
+    "topic": "SPI-001 literature discovery; scientific acceptance pending. Conference paper",
+    "lenses": [
+      "Technology",
+      "Governance"
+    ]
+  },
+  {
+    "title": "in-toto: Providing farm-to-table guarantees for bits and bytes",
+    "authors": [
+      "Santiago Torres-Arias",
+      "Hammad Afzali",
+      "Trishank Karthik Kuppusamy",
+      "Reza Curtmola",
+      "Justin Cappos"
+    ],
+    "publisher": "USENIX",
+    "publication_date": "2019",
+    "doi": "",
+    "url": "https://www.usenix.org/conference/usenixsecurity19/presentation/torres-arias",
+    "access": "unknown",
+    "type": "Article",
+    "topic": "SPI-001 literature discovery; scientific acceptance pending. Conference paper",
+    "lenses": [
+      "Technology",
+      "Governance"
+    ]
+  },
+  {
+    "title": "Survivable key compromise in software update systems",
+    "authors": [
+      "Justin Samuel",
+      "Nick Mathewson",
+      "Justin Cappos",
+      "Roger Dingledine"
+    ],
+    "publisher": "ACM",
+    "publication_date": "2010",
+    "doi": "10.1145/1866307.1866315",
+    "url": "https://doi.org/10.1145/1866307.1866315",
+    "access": "unknown",
+    "type": "Article",
+    "topic": "SPI-001 literature discovery; scientific acceptance pending. Conference paper",
+    "lenses": [
+      "Technology",
+      "Governance"
+    ]
+  },
+  {
+    "title": "PROV-DM: The PROV Data Model",
+    "authors": [
+      "Luc Moreau (editor)",
+      "Paolo Missier (editor)"
+    ],
+    "publisher": "W3C",
+    "publication_date": "2013-04-30",
+    "doi": "",
+    "url": "https://www.w3.org/TR/2013/REC-prov-dm-20130430/",
+    "access": "unknown",
+    "type": "Article",
+    "topic": "SPI-001 literature discovery; scientific acceptance pending. Technical specification",
+    "lenses": [
+      "Technology",
+      "Governance"
+    ]
+  },
+  {
+    "title": "RFC 9334: Remote ATtestation procedureS (RATS) Architecture",
+    "authors": [
+      "H. Birkholz",
+      "D. Thaler",
+      "M. Richardson",
+      "N. Smith",
+      "W. Pan"
+    ],
+    "publisher": "RFC Editor",
+    "publication_date": "2023-01",
+    "doi": "10.17487/RFC9334",
+    "url": "https://www.rfc-editor.org/rfc/rfc9334.html",
+    "access": "unknown",
+    "type": "Article",
+    "topic": "SPI-001 literature discovery; scientific acceptance pending. Technical specification",
+    "lenses": [
+      "Technology",
+      "Governance"
+    ]
+  },
+  {
+    "title": "RFC 9711: The Entity Attestation Token (EAT)",
+    "authors": [
+      "L. Lundblade",
+      "G. Mandyam",
+      "J. O'Donoghue",
+      "C. Wallace"
+    ],
+    "publisher": "RFC Editor",
+    "publication_date": "2025-04",
+    "doi": "10.17487/RFC9711",
+    "url": "https://www.rfc-editor.org/rfc/rfc9711.html",
+    "access": "unknown",
+    "type": "Article",
+    "topic": "SPI-001 literature discovery; scientific acceptance pending. Technical specification",
+    "lenses": [
+      "Technology",
+      "Governance"
+    ]
+  },
+  {
+    "title": "RFC 9052: CBOR Object Signing and Encryption (COSE): Structures and Process",
+    "authors": [
+      "J. Schaad"
+    ],
+    "publisher": "RFC Editor",
+    "publication_date": "2022-08",
+    "doi": "10.17487/RFC9052",
+    "url": "https://www.rfc-editor.org/rfc/rfc9052.html",
+    "access": "unknown",
+    "type": "Article",
+    "topic": "SPI-001 literature discovery; scientific acceptance pending. Technical specification",
+    "lenses": [
+      "Technology",
+      "Governance"
+    ]
+  },
+  {
+    "title": "RFC 8785: JSON Canonicalization Scheme (JCS)",
+    "authors": [
+      "A. Rundgren",
+      "B. Jordan",
+      "S. Erdtman"
+    ],
+    "publisher": "RFC Editor",
+    "publication_date": "2020-06",
+    "doi": "10.17487/RFC8785",
+    "url": "https://www.rfc-editor.org/rfc/rfc8785.html",
+    "access": "unknown",
+    "type": "Article",
+    "topic": "SPI-001 literature discovery; scientific acceptance pending. Technical specification",
+    "lenses": [
+      "Technology",
+      "Governance"
+    ]
+  },
+  {
+    "title": "RFC 3161: Internet X.509 Public Key Infrastructure Time-Stamp Protocol (TSP)",
+    "authors": [
+      "C. Adams",
+      "P. Cain",
+      "D. Pinkas",
+      "R. Zuccherato"
+    ],
+    "publisher": "RFC Editor",
+    "publication_date": "2001-08",
+    "doi": "10.17487/RFC3161",
+    "url": "https://www.rfc-editor.org/rfc/rfc3161.html",
+    "access": "unknown",
+    "type": "Article",
+    "topic": "SPI-001 literature discovery; scientific acceptance pending. Technical specification",
+    "lenses": [
+      "Technology",
+      "Governance"
+    ]
+  },
+  {
+    "title": "RFC 9162: Certificate Transparency Version 2.0",
+    "authors": [
+      "B. Laurie",
+      "E. Messeri",
+      "R. Stradling"
+    ],
+    "publisher": "RFC Editor",
+    "publication_date": "2021-12",
+    "doi": "10.17487/RFC9162",
+    "url": "https://www.rfc-editor.org/rfc/rfc9162.html",
+    "access": "unknown",
+    "type": "Article",
+    "topic": "SPI-001 literature discovery; scientific acceptance pending. Technical specification",
+    "lenses": [
+      "Technology",
+      "Governance"
+    ]
+  },
+  {
+    "title": "RFC 9338: CBOR Object Signing and Encryption (COSE): Countersignatures",
+    "authors": [
+      "J. Schaad"
+    ],
+    "publisher": "RFC Editor",
+    "publication_date": "2022-12",
+    "doi": "10.17487/RFC9338",
+    "url": "https://www.rfc-editor.org/rfc/rfc9338.html",
+    "access": "unknown",
+    "type": "Article",
+    "topic": "SPI-001 literature discovery; scientific acceptance pending. Technical specification",
+    "lenses": [
+      "Technology",
+      "Governance"
+    ]
   }
 ]
