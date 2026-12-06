@@ -338,5 +338,27 @@
       "Governance",
       "Data"
     ]
+  },
+  {
+    "title": "NIST AI 100-1 — Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+    "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+    "description": "Foundational voluntary AI risk governance framework; GOVERN, MAP, MEASURE and MANAGE. Supports CRSIS-47 assurance and independent validation planning, not compliance certification.",
+    "status": "Public NIST framework",
+    "publication_date": "2023-01",
+    "lenses": [
+      "Governance",
+      "Data"
+    ]
+  },
+  {
+    "title": "NIST AI RMF Playbook",
+    "url": "https://airc.nist.gov/airmf-resources/playbook/",
+    "description": "Companion guidance for implementing AI RMF outcomes, including scientific integrity and testing, evaluation, verification and validation. Multiple file formats represent one work.",
+    "status": "Public NIST guidance",
+    "publication_date": null,
+    "lenses": [
+      "Governance",
+      "Data"
+    ]
   }
 ]
