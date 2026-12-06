@@ -360,5 +360,15 @@
       "Governance",
       "Data"
     ]
+  },
+  {
+    "title": "Crosswalk ISO/IEC 23894 and NIST AI RMF (Revised)",
+    "url": "https://airc.nist.gov/documents/3/ai-2025-00109_revised_ISO_IEC_23894_Crosswalk_to_the_NIST_AI_RMF.pdf",
+    "description": "INCITS/AI · Maps AI RMF 1.0 functions to selected ISO/IEC 23894:2023 clauses. NIST AIRC hosts this third-party resource. The mapping does not establish endorsement or comprehensive equivalence.",
+    "status": "Revised crosswalk · NIST-INT001-CW01",
+    "publication_date": "2025-08-14",
+    "lenses": [
+      "Governance"
+    ]
   }
 ]
