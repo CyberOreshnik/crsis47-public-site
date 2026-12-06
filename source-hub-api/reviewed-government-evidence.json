@@ -567,5 +567,104 @@
       "Governance",
       "Technology"
     ]
+  },
+  {
+    "title": "A Plan for Global Engagement on AI Standards",
+    "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-5.pdf",
+    "description": "National Institute of Standards and Technology · Describes a plan for engagement in AI standards development.",
+    "status": "Historical final edition; April 2025 revision exists · NIST-INT001-AI-100-5",
+    "publication_date": "2024-07",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ]
+  },
+  {
+    "title": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile",
+    "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+    "description": "National Institute of Standards and Technology · Cross-sectoral profile of AI RMF 1.0 for generative AI risk management.",
+    "status": "Final technical publication · NIST-INT001-AI-600-1",
+    "publication_date": "2024-07",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ]
+  },
+  {
+    "title": "Managing Misuse Risk for Dual-Use Foundation Models (Initial Public Draft)",
+    "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.800-1.ipd.pdf",
+    "description": "National Institute of Standards and Technology · Historical draft of voluntary guidelines on identifying and managing foundation model misuse risks.",
+    "status": "Historical initial public draft; second draft exists · NIST-INT001-AI-800-1",
+    "publication_date": "2024-07",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ]
+  },
+  {
+    "title": "Towards a Standard for Identifying and Managing Bias in Artificial Intelligence",
+    "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1270.pdf",
+    "description": "National Institute of Standards and Technology · Examines systematic, statistical and human sources of AI bias and approaches to managing them.",
+    "status": "Final special publication · NIST-INT001-SP-1270",
+    "publication_date": "2022-03",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ]
+  },
+  {
+    "title": "Secure Software Development Practices for Generative AI and Dual-Use Foundation Models: An SSDF Community Profile",
+    "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-218A.pdf",
+    "description": "National Institute of Standards and Technology · Extends SSDF guidance to practices for generative AI and dual-use foundation model development.",
+    "status": "Final special publication · NIST-INT001-SP-800-218A",
+    "publication_date": "2024-07",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ]
+  },
+  {
+    "title": "Psychological Foundations of Explainability and Interpretability in Artificial Intelligence",
+    "url": "https://nvlpubs.nist.gov/nistpubs/ir/2021/NIST.IR.8367.pdf",
+    "description": "National Institute of Standards and Technology · Reviews experimental psychology literature on interpretation and comprehension in relation to explainable AI.",
+    "status": "Final interagency report · NIST-INT001-NISTIR-8367",
+    "publication_date": "2021-04",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ]
+  },
+  {
+    "title": "U.S. Leadership in AI: A Plan for Federal Engagement in Developing Technical Standards and Related Tools",
+    "url": "https://www.nist.gov/system/files/documents/2019/08/10/ai_standards_fedengagement_plan_9aug2019.pdf",
+    "description": "National Institute of Standards and Technology · Federal engagement plan prepared in response to Executive Order 13859.",
+    "status": "Historical federal engagement plan · NIST-INT001-FEDERAL-AI-STANDARDS-PLAN",
+    "publication_date": "2019-08",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ]
+  },
+  {
+    "title": "AI RMF 1.0 Crosswalk to OECD, EO 13960, Proposed EU AI Act, and Blueprint for an AI Bill of Rights",
+    "url": "https://www.nist.gov/system/files/documents/2023/01/26/crosswalk_AI_RMF_1_0_OECD_EO_AIA_BoR.pdf",
+    "description": "National Institute of Standards and Technology · Maps selected concepts as of January 2023, including the then-proposed EU AI Act. It does not establish current legal applicability.",
+    "status": "Historical crosswalk · NIST-INT001-CW10",
+    "publication_date": "2023-01-26",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ]
+  },
+  {
+    "title": "NIST AI RMF to ISO/IEC FDIS 42001 AI Management System Crosswalk",
+    "url": "https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf",
+    "description": "Microsoft · Maps AI RMF outcomes to a final draft of ISO/IEC 42001. NIST AIRC hosts this third-party crosswalk.",
+    "status": "Historical FDIS crosswalk · NIST-INT001-CW12",
+    "publication_date": null,
+    "lenses": [
+      "Governance",
+      "Technology"
+    ]
   }
 ]

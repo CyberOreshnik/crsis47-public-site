@@ -754,5 +754,54 @@
       "Governance",
       "Technology"
     ]
+  },
+  {
+    "title": "Crosswalk Between BSA Framework to Build Trust in AI and NIST AI Risk Management Framework",
+    "url": "https://www.bsa.org/files/policy-filings/04122023aiframeworknistcrosswalk.pdf",
+    "doi": "",
+    "authors": [
+      "BSA | The Software Alliance"
+    ],
+    "publisher": "BSA | The Software Alliance",
+    "publication_date": "2023-04-12",
+    "access": "open_access",
+    "type": "Article",
+    "topic": "Maps selected provisions of BSA’s framework to AI RMF outcomes. NIST listing does not establish equivalence or endorsement. · NIST-INT001-CW13",
+    "lenses": [
+      "Governance"
+    ]
+  },
+  {
+    "title": "Financial Services AI Risk Management Framework — Publisher Resource Page",
+    "url": "https://cyberriskinstitute.org/artificial-intelligence-risk-management/",
+    "doi": "",
+    "authors": [
+      "Cyber Risk Institute"
+    ],
+    "publisher": "Cyber Risk Institute",
+    "publication_date": "2026-02-12",
+    "access": "open_access",
+    "type": "Article",
+    "topic": "Publisher resource page for the financial-sector framework and implementation materials · NIST-INT001-UC05",
+    "lenses": [
+      "Governance"
+    ]
+  },
+  {
+    "title": "AAAS Reference Materials for Judges — Artificial Intelligence and the Courts",
+    "url": "https://www.aaas.org/programs/srj/judicial-materials",
+    "doi": "",
+    "authors": [
+      "American Association for the Advancement of Science"
+    ],
+    "publisher": "American Association for the Advancement of Science",
+    "publication_date": null,
+    "access": "open_access",
+    "type": "Article",
+    "topic": "Publisher collection page that indexes judicial reference materials and AI papers · NIST-INT001-AAAS-COLLECTION",
+    "lenses": [
+      "Governance",
+      "People"
+    ]
   }
 ]
