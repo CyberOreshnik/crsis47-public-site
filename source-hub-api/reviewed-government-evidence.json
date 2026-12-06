@@ -370,5 +370,15 @@
     "lenses": [
       "Governance"
     ]
+  },
+  {
+    "title": "Crosswalk ISO/IEC 42005 and NIST AI RMF",
+    "url": "https://airc.nist.gov/documents/2/ai-2025-00108_ISO_IEC_42005_to_NIST_AI_RMF_Crosswalk.pdf",
+    "description": "INCITS/AI · Maps selected provisions on AI system impact assessment to AI RMF 1.0. NIST AIRC hosts this third-party crosswalk. The mapping does not establish endorsement or comprehensive equivalence.",
+    "status": "Published crosswalk · NIST-INT001-CW02",
+    "publication_date": "2025-08-14",
+    "lenses": [
+      "Governance"
+    ]
   }
 ]
