@@ -537,8 +537,8 @@
   },
   {
     "title": "2024 NIST GenAI Pilot Evaluation Report: Text-to-Text Evaluation Overview and Results",
-    "url": "https://doi.org/10.6028/NIST.AI.700-1",
-    "description": "National Institute of Standards and Technology · Reports an evaluation pilot for text generation and discrimination.",
+    "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.700-1.pdf",
+    "description": "10.6028/NIST.AI.700-1 · National Institute of Standards and Technology · Reports an evaluation pilot for text generation and discrimination.",
     "status": "Final NIST technical publication · NIST-INT001-AI-700-1",
     "publication_date": "2025-06",
     "lenses": [
@@ -548,8 +548,8 @@
   },
   {
     "title": "Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations (2025 Edition)",
-    "url": "https://doi.org/10.6028/NIST.AI.100-2e2025",
-    "description": "National Institute of Standards and Technology · Defines terminology and organizes concepts for evaluating adversarial machine learning risks and mitigations.",
+    "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf",
+    "description": "10.6028/NIST.AI.100-2e2025 · National Institute of Standards and Technology · Defines terminology and organizes concepts for evaluating adversarial machine learning risks and mitigations.",
     "status": "Final NIST technical publication, e2025 · NIST-INT001-AI-100-2",
     "publication_date": "2025-03",
     "lenses": [
