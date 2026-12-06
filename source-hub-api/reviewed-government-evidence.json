@@ -380,5 +380,38 @@
     "lenses": [
       "Governance"
     ]
+  },
+  {
+    "title": "The Language of Trustworthy AI: An In-Depth Glossary of Terms",
+    "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-3.pdf",
+    "description": "NIST AI 100-3 · Describes the development of shared terminology for trustworthy AI and provides examples of definitions across disciplines.",
+    "status": "NIST technical publication · NIST-INT001-AI-100-3",
+    "publication_date": "2023-03",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ]
+  },
+  {
+    "title": "City of San José — AI Risk Management Framework Use Case",
+    "url": "https://airc.nist.gov/docs/City_of_San_Jose_CA.pdf",
+    "description": "City of San José · Describes gaps identified in the city’s application of AI RMF 1.0 and recommends governance improvements. NIST AIRC hosts the use case. The separately listed companion workbook is not part of this PDF.",
+    "status": "Municipal use case · NIST-INT001-UC01",
+    "publication_date": null,
+    "lenses": [
+      "Governance",
+      "People"
+    ]
+  },
+  {
+    "title": "Crosswalk Between NIST AI 600-1 and Singapore IMDA AI Verify",
+    "url": "https://airc.nist.gov/documents/1/20250527-Crosswalk_NIST_600-1_IMDA_AI_Verify.pdf",
+    "description": "Singapore Infocomm Media Development Authority · Maps selected NIST Generative AI Profile actions to AI Verify testing provisions. NIST AIRC hosts the mapping; listing does not establish endorsement or comprehensive equivalence.",
+    "status": "Published crosswalk · NIST-INT001-CW03",
+    "publication_date": "2025-05-28",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ]
   }
 ]
