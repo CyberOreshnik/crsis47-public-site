@@ -666,5 +666,16 @@
       "Governance",
       "Technology"
     ]
+  },
+  {
+    "title": "Assessing Risks and Impacts of AI (ARIA): Pilot Evaluation Report",
+    "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.700-2.pdf",
+    "description": "National Institute of Standards and Technology · 10.6028/NIST.AI.700-2 · Describes the ARIA 0.1 pilot evaluation design, assessment methods and measurement approach.",
+    "status": "Final NIST technical publication · NIST-INT001-AI-700-2",
+    "publication_date": "2025-11-13",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ]
   }
 ]
