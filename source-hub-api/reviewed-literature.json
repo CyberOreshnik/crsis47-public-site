@@ -737,5 +737,22 @@
       "Technology",
       "Governance"
     ]
+  },
+  {
+    "title": "A Taxonomy of Trustworthiness for AI — Supplementary Tables",
+    "url": "https://cltc.berkeley.edu/wp-content/uploads/2023/12/Taxonomy_of_AI_Trustworthiness_tables.pdf",
+    "doi": "",
+    "authors": [
+      "UC Berkeley Center for Long-Term Cybersecurity"
+    ],
+    "publisher": "UC Berkeley Center for Long-Term Cybersecurity",
+    "publication_date": "2023-12-07",
+    "access": "open_access",
+    "type": "Article",
+    "topic": "Companion tables to the AI trustworthiness taxonomy · NIST-INT001-CW08",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ]
   }
 ]

@@ -413,5 +413,159 @@
       "Governance",
       "Technology"
     ]
+  },
+  {
+    "title": "Crosswalk NIST AI RMF and TTA Guidebook",
+    "url": "https://airc.nist.gov/docs/20241216-Crosswalk_NIST_AI_RMF_TTA_Guidebook3.pdf",
+    "description": "Korea Telecommunications Technology Association · Compares AI RMF with Korea’s guidebook for developing trustworthy AI.",
+    "status": "Published crosswalk · NIST-INT001-CW04",
+    "publication_date": "2024-12-23",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ]
+  },
+  {
+    "title": "J-AISI/NIST Crosswalk 1: Terminology",
+    "url": "https://airc.nist.gov/docs/FINAL_Crosswalk1_Terminology_RMF_GfB.pdf",
+    "description": "Japan AI Safety Institute and NIST · Compares terminology in AI RMF 1.0 and Japan’s AI Guidelines for Business.",
+    "status": "Published crosswalk · NIST-INT001-CW05",
+    "publication_date": "2024-04-29",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ]
+  },
+  {
+    "title": "J-AISI/NIST Crosswalk 2: Concepts",
+    "url": "https://airc.nist.gov/docs/FINAL_Crosswalk2_Concepts_RMF_GfB.pdf",
+    "description": "Japan AI Safety Institute and NIST · Compares concepts in AI RMF 1.0 and Japan’s AI Guidelines for Business.",
+    "status": "Published crosswalk · NIST-INT001-CW06",
+    "publication_date": "2024-09-17",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ]
+  },
+  {
+    "title": "Crosswalk Between the NIST AI RMF and ISO/IEC 5338 and 5339",
+    "url": "https://airc.nist.gov/docs/Crosswalk_NIST_AI_RMF_and_ISO_5338_5339.pdf",
+    "description": "INCITS/AI · Maps AI RMF elements to selected software and AI life-cycle guidance.",
+    "status": "Published crosswalk · NIST-INT001-CW07",
+    "publication_date": "2024-04-11",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ]
+  },
+  {
+    "title": "Crosswalk Between NIST AI RMF 1.0 and Singapore IMDA AI Verify",
+    "url": "https://airc.nist.gov/docs/NIST_AI_RMF_to_AI_Verify_Crosswalk.pdf",
+    "description": "National Institute of Standards and Technology · Maps AI RMF 1.0 to selected provisions of the AI Verify framework. This is distinct from the generative AI profile crosswalk.",
+    "status": "Published crosswalk · NIST-INT001-CW09",
+    "publication_date": "2023-10-10",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ]
+  },
+  {
+    "title": "Crosswalk Between NIST AI RMF 1.0 and ISO/IEC FDIS 23894",
+    "url": "https://www.nist.gov/system/files/documents/2023/01/26/crosswalk_AI_RMF_1_0_ISO_IEC_23894.pdf",
+    "description": "National Institute of Standards and Technology · Maps AI RMF 1.0 to the final draft international standard. See the revised ISO/IEC 23894 crosswalk for the published standard.",
+    "status": "Historical and superseded FDIS crosswalk · NIST-INT001-CW11",
+    "publication_date": "2023-01-26",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ]
+  },
+  {
+    "title": "Workday — NIST AI RMF Use Case",
+    "url": "https://airc.nist.gov/docs/workday-success-story.pdf",
+    "description": "Workday · Workday describes its use of AI RMF in enterprise governance. NIST AIRC hosts the example.",
+    "status": "Third-party use case · NIST-INT001-UC03",
+    "publication_date": null,
+    "lenses": [
+      "Governance",
+      "People"
+    ]
+  },
+  {
+    "title": "Google DeepMind — NIST AI RMF 1.0 Gap Analysis Template",
+    "url": "https://airc.nist.gov/docs/Template_Google_DeepMind_gap_analysis-NIST_AIRMF_1.0.xlsx",
+    "description": "Google DeepMind · Workbook template to compare governance practices against AI RMF 1.0. NIST AIRC hosts the template.",
+    "status": "Third-party template · NIST-INT001-UC04",
+    "publication_date": null,
+    "lenses": [
+      "Governance",
+      "People"
+    ]
+  },
+  {
+    "title": "ElevenLabs Leverages the NIST AI Risk Management Framework for Voice AI",
+    "url": "https://airc.nist.gov/documents/4/ElevenLabs_NIST_AI_RMF_Case_Study_2026.pdf",
+    "description": "ElevenLabs · ElevenLabs describes its application of AI RMF to voice AI. NIST AIRC hosts the example.",
+    "status": "Third-party use case · NIST-INT001-UC06",
+    "publication_date": "2026",
+    "lenses": [
+      "Governance",
+      "People"
+    ]
+  },
+  {
+    "title": "Autonomous Vehicle Risk Management Profile for Traffic Sign Recognition",
+    "url": "https://airc.nist.gov/docs/Traffic_Sign_Recognition_Use_Case_Profile-NIST_AI_RMF.pdf",
+    "description": "University of Michigan–Dearborn · A research profile mapping AI RMF outcomes to an autonomous vehicle traffic sign recognition use case. NIST AIRC hosts the profile.",
+    "status": "Third-party use case · NIST-INT001-UC07",
+    "publication_date": "2023-12",
+    "lenses": [
+      "Governance",
+      "People"
+    ]
+  },
+  {
+    "title": "Reducing Risks Posed by Synthetic Content: An Overview of Technical Approaches to Digital Content Transparency (Initial Public Draft)",
+    "url": "https://airc.nist.gov/docs/NIST.AI.100-4.SyntheticContent.ipd.pdf",
+    "description": "National Institute of Standards and Technology · Initial public draft on approaches to digital content transparency. The November 2024 final edition has a separate DOI, 10.6028/NIST.AI.100-4.",
+    "status": "Historical initial public draft; final edition has a separate DOI · NIST-INT001-AI-100-4",
+    "publication_date": "2024-04",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ]
+  },
+  {
+    "title": "2024 NIST GenAI Pilot Evaluation Report: Text-to-Text Evaluation Overview and Results",
+    "url": "https://doi.org/10.6028/NIST.AI.700-1",
+    "description": "National Institute of Standards and Technology · Reports an evaluation pilot for text generation and discrimination.",
+    "status": "Final NIST technical publication · NIST-INT001-AI-700-1",
+    "publication_date": "2025-06",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ]
+  },
+  {
+    "title": "Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations (2025 Edition)",
+    "url": "https://doi.org/10.6028/NIST.AI.100-2e2025",
+    "description": "National Institute of Standards and Technology · Defines terminology and organizes concepts for evaluating adversarial machine learning risks and mitigations.",
+    "status": "Final NIST technical publication, e2025 · NIST-INT001-AI-100-2",
+    "publication_date": "2025-03",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ]
+  },
+  {
+    "title": "Four Principles of Explainable Artificial Intelligence",
+    "url": "https://nvlpubs.nist.gov/nistpubs/ir/2021/NIST.IR.8312.pdf",
+    "description": "National Institute of Standards and Technology · Describes four principles to guide the evaluation of explainable AI systems.",
+    "status": "Final NIST interagency report · NIST-INT001-NISTIR-8312",
+    "publication_date": "2021-09",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ]
   }
 ]
