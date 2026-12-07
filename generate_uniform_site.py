@@ -103,7 +103,7 @@ NVIDIA_CONFIG=ROOT/'assets/nvidia-editors-special-edition-unnumbered'
 def nvidia_card(lang):
  cover=asset('uniform/'+NVIDIA_COVER)
  detail=loc(lang,NVIDIA_ROUTE)
- return ('<article class="file book-file case-file"><div>'
+ return ('<article class="file book-file case-file nvidia-special-edition"><div>'
          f'<span class="tag">{NVIDIA_EDITION}</span>'
          f'<div class="case-cover-frame nvidia-cover-frame"><img class="case-cover" src="{cover}" width="1050" height="1148" loading="lazy" alt="{NVIDIA_TITLE} cover"></div>'
          f'<h3>{NVIDIA_TITLE}</h3></div><a class="collection-action" href="{detail}">View cover and availability</a></article>')
