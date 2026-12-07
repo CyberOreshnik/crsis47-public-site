@@ -94,6 +94,37 @@ def casecard(c,lang):
  return '<article class="file book-file case-file"><div><span class="tag">'+escape(T(c['status'],lang))+'</span>'+cover+'<h3><a href="'+loc(lang,route)+'">'+escape(T(c['title'],lang))+'</a></h3><p>'+escape(T(c['description'],lang))+'</p></div>'+action+'</article>'
 def faa_card():
  return ('<article class="file book-file case-file" style="background:#f8aa05;color:#091d32;border-color:#091d32;box-shadow:inset 0 0 0 2px #091d32,0 0 0 1px #f8aa05" aria-label="FAA Editor\'s Special Edition"><div><span class="tag" style="background:#091d32;color:#f8aa05;border-color:#091d32">EDITOR\'S SPECIAL EDITION · UNNUMBERED</span><div class="case-cover-frame" style="background:#0a1c30;box-shadow:0 0 0 4px #f8aa05"><img style="display:block;width:100%;height:100%;object-fit:contain" src="'+asset('uniform/faa-premium-cover.png')+'" width="765" height="990" loading="lazy" alt="The Modernization Accountability Gap, FAA Terminal Flight Data Manager, Editor\'s Special Edition, unnumbered"></div><h3 style="color:#091d32">FAA — The Modernization Accountability Gap</h3><p style="color:#091d32">An evidence-based investigation of FAA Terminal Flight Data Manager modernization through People, Governance, Data, and Technology (PGDT). Includes a 23-page case study, four progressive instructional packets, and a government-records disclosure. Five PDFs; 37 pages total.</p></div><a class="collection-action" style="background:#091d32;color:#f8aa05;border-color:#091d32" href="https://payhip.com/b/hq10s" rel="noopener noreferrer">Purchase professional edition — $5.00</a></article>')
+NVIDIA_ROUTE='case-studies/nvidia-the-human-attack-surface/'
+NVIDIA_TITLE='NVIDIA — The Human Attack Surface'
+NVIDIA_EDITION='EDITOR’S SPECIAL EDITION · UNNUMBERED'
+NVIDIA_COVER='nvidia-editors-special-edition-cover.png'
+NVIDIA_CONFIG=ROOT/'assets/nvidia-editors-special-edition-unnumbered'
+
+def nvidia_card(lang):
+ cover=asset('uniform/'+NVIDIA_COVER)
+ detail=loc(lang,NVIDIA_ROUTE)
+ return ('<article class="file book-file case-file"><div>'
+         f'<span class="tag">{NVIDIA_EDITION}</span>'
+         f'<div class="case-cover-frame"><img class="case-cover" src="{cover}" width="1050" height="1500" loading="lazy" alt="{NVIDIA_TITLE} cover"></div>'
+         f'<h3>{NVIDIA_TITLE}</h3></div><a class="collection-action" href="{detail}">View cover and availability</a></article>')
+
+def nvidia_detail(lang):
+ settings=json.loads((NVIDIA_CONFIG/'release.json').read_text(encoding='utf8'))
+ purchase_url=settings.get('payhip_product_url')
+ offer='<p class="detail-note">Commercial release is on hold pending accessibility acceptance.</p>'
+ if settings.get('release_authorized') is True:
+  url=urlsplit(purchase_url or '')
+  if (url.scheme!='https' or url.netloc!='payhip.com' or
+      not re.fullmatch(r'/b/[A-Za-z0-9]+/?',url.path) or url.query or url.fragment):
+   raise ValueError('NVIDIA release requires a valid Payhip product URL')
+  offer=f'<a class="button" href="{escape(purchase_url,quote=True)}">View on Payhip</a>'
+ cover=asset('uniform/'+NVIDIA_COVER)
+ back=loc(lang,'case-studies/')
+ return (f'<section class="wrap detail-page"><a class="back-link" href="{back}">← All case studies</a>'
+         f'<div class="case-detail-layout"><div><p class="eyebrow">{NVIDIA_EDITION}</p>'
+         f'<h1>{NVIDIA_TITLE}</h1><p class="detail-hook">Corporate Trust, Executive Authority and the Protection of Strategic Technology</p>{offer}</div>'
+         f'<div class="case-cover-frame detail-case-cover"><img class="case-cover" src="{cover}" width="1050" height="1500" alt="{NVIDIA_TITLE} cover"></div></div></section>')
+
 def cabinet(kind,lang,shelf=True):
  items=CAT['books' if kind=='books' else 'cases'];name='Books' if kind=='books' else 'Case Studies'
  cards=''
@@ -101,7 +132,8 @@ def cabinet(kind,lang,shelf=True):
   cards+=bookcard(item,lang) if kind=='books' else casecard(item,lang)
   if kind=='case-studies' and str(item['id']).zfill(3)=='004':
    cards+=faa_card()
- return '<div class="cabinet" data-collection="'+kind+'" data-page-size="'+str(COLLECTIONS[kind]['page_size'])+'"><div class="cabinet-top"><strong>'+escape(T(name,lang))+' / '+str(len(items)+(1 if kind=='case-studies' else 0))+'</strong>'+ (controls(lang) if shelf else '')+'</div><div class="'+('shelf' if shelf else 'catalog-grid')+'">'+cards+'</div>'+('<p class="cabinet-hint">'+escape(T('Scroll to browse the complete collection',lang))+'</p>' if shelf else '')+'</div>'
+ if kind=='case-studies':cards+=nvidia_card(lang)
+ return '<div class="cabinet" data-collection="'+kind+'" data-page-size="'+str(COLLECTIONS[kind]['page_size'])+'"><div class="cabinet-top"><strong>'+escape(T(name,lang))+' / '+str(len(items)+(2 if kind=='case-studies' else 0))+'</strong>'+ (controls(lang) if shelf else '')+'</div><div class="'+('shelf' if shelf else 'catalog-grid')+'">'+cards+'</div>'+('<p class="cabinet-hint">'+escape(T('Scroll to browse the complete collection',lang))+'</p>' if shelf else '')+'</div>'
 def collection(kind,lang,home=False):
  title='Books File Cabinet' if kind=='books' else 'Case Study File Cabinet'
  intro='A growing collection on cybersecurity, leadership, uncertainty, and the human cost of decisions.' if kind=='books' else 'Investigations in the CRSIS-47 case-study progression. Availability is stated for each edition.'
@@ -128,6 +160,7 @@ def standalone(name,lang):
  raw=re.sub(r'<h2([^>]*)>(.*?)</h2>',r'<h1\1>\2</h1>',raw,count=1,flags=re.S)
  return localize(raw,lang,name+'/')
 def page_body(route,lang):
+ if route==NVIDIA_ROUTE:return nvidia_detail(lang)
  if not route:
   return localize(CONTENT['sections']['hero'],lang,route)+home_search(lang,T,loc)+collection('case-studies',lang,True)+collection('books',lang,True)+localize(CONTENT['sections']['research'],lang,route)+localize(CONTENT['sections']['about'],lang,route)+localize(CONTENT['sections']['contact'],lang,route)+localize(CONTENT['sections']['closing'],lang,route)
  if route=='search/':return search_body(lang,T,loc)
@@ -144,6 +177,7 @@ def page_body(route,lang):
   if route=='case-studies/'+c['slug']+'/':return detail_case(c,lang)
  raise ValueError(route)
 def title_for(route,lang):
+ if route==NVIDIA_ROUTE:return NVIDIA_TITLE+' | CRSIS-47'
  if not route:return 'CRSIS-47 | The Evidence Chamber'
  for b in CAT['books']:
   if route=='books/'+b['slug']+'/':return b.get('copy',{}).get(lang,b.get('copy',{}).get('en',{})).get('title',b['title'])+' | CRSIS-47'
@@ -156,7 +190,7 @@ def page(route,lang):
  alternates=''.join('<link rel="alternate" hreflang="'+c+'" href="https://cyberoreshnik.github.io'+loc(c,route)+'">' for c,_ in LANGS)
  footer='<footer class="footer"><a href="'+loc(lang)+'">CRSIS-47 · The Evidence Chamber</a><p>'+escape(T('Where Evidence Becomes Judgment',lang))+'</p><a href="#top">'+escape(T('Return to top',lang))+' ↑</a></footer>'
  return '<!doctype html><html lang="'+lang+'" dir="'+('rtl' if rtl else 'ltr')+'"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+escape(title_for(route,lang))+'</title><link rel="canonical" href="https://cyberoreshnik.github.io'+loc(lang,route)+'">'+alternates+'<link rel="icon" type="image/png" href="'+asset('shield.png')+'"><link rel="stylesheet" href="'+asset('uniform/site.css')+'"><script src="'+asset('uniform/site.js')+'" defer></script></head><body id="top"><a class="skip-link" href="#main">'+escape(T('Skip to content',lang))+'</a>'+nav(lang,route)+note+'<main id="main">'+body+'</main>'+footer+'</body></html>'
-def routes():return ['', 'books/','case-studies/','research/','about/','contact/','updates/','glossary.html','search/']+['books/'+b['slug']+'/' for b in CAT['books']]+['case-studies/'+c['slug']+'/' for c in CAT['cases']]
+def routes():return ['', 'books/','case-studies/','research/','about/','contact/','updates/','glossary.html','search/',NVIDIA_ROUTE]+['books/'+b['slug']+'/' for b in CAT['books']]+['case-studies/'+c['slug']+'/' for c in CAT['cases']]
 def target(lang,route):
  prefix='' if lang=='en' else lang+'/'
  return S/prefix/(route if route.endswith('.html') else route+'index.html')
@@ -201,6 +235,9 @@ def main():
  assert hashlib.sha256((U/'case007.webp').read_bytes()).hexdigest()=='598cc77b4e8834a6d90cf4a8e3c741beee71c86f3446d346e35861dc6906cca8','Case 007 approved cover checksum mismatch'
  for name in ['site.css','site.js','faa-premium-cover.png','case005.jpg','case006.webp','case007.webp']:
   (public/name).write_bytes((U/name).read_bytes());output['uniform/'+name]=hashlib.sha256((public/name).read_bytes()).hexdigest()
+ cover_path=public/NVIDIA_COVER
+ cover_path.write_bytes((NVIDIA_CONFIG/'cover.png').read_bytes())
+ output['uniform/'+NVIDIA_COVER]=hashlib.sha256(cover_path.read_bytes()).hexdigest()
  manifest={'version':'uniform-catalog-1','languages':[c for c,_ in LANGS],'books':len(CAT['books']),'cases':len(CAT['cases']),'files':output}
  (S/'uniform-manifest.json').write_text(json.dumps(manifest,indent=2),encoding='utf8')
  m=json.loads((S/'deployment-manifest.json').read_text(encoding='utf8'));m['uniform_website']=manifest;m['files'].update(output)
