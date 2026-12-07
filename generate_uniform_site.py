@@ -105,7 +105,7 @@ def nvidia_card(lang):
  detail=loc(lang,NVIDIA_ROUTE)
  return ('<article class="file book-file case-file"><div>'
          f'<span class="tag">{NVIDIA_EDITION}</span>'
-         f'<div class="case-cover-frame"><img class="case-cover" src="{cover}" width="1050" height="1500" loading="lazy" alt="{NVIDIA_TITLE} cover"></div>'
+         f'<div class="case-cover-frame nvidia-cover-frame"><img class="case-cover" src="{cover}" width="1050" height="1148" loading="lazy" alt="{NVIDIA_TITLE} cover"></div>'
          f'<h3>{NVIDIA_TITLE}</h3></div><a class="collection-action" href="{detail}">View cover and availability</a></article>')
 
 def nvidia_detail(lang):
@@ -123,7 +123,7 @@ def nvidia_detail(lang):
  return (f'<section class="wrap detail-page"><a class="back-link" href="{back}">← All case studies</a>'
          f'<div class="case-detail-layout"><div><p class="eyebrow">{NVIDIA_EDITION}</p>'
          f'<h1>{NVIDIA_TITLE}</h1><p class="detail-hook">Corporate Trust, Executive Authority and the Protection of Strategic Technology</p>{offer}</div>'
-         f'<div class="case-cover-frame detail-case-cover"><img class="case-cover" src="{cover}" width="1050" height="1500" alt="{NVIDIA_TITLE} cover"></div></div></section>')
+         f'<div class="case-cover-frame detail-case-cover nvidia-cover-frame"><img class="case-cover" src="{cover}" width="1050" height="1148" alt="{NVIDIA_TITLE} cover"></div></div></section>')
 
 def cabinet(kind,lang,shelf=True):
  items=CAT['books' if kind=='books' else 'cases'];name='Books' if kind=='books' else 'Case Studies'
@@ -236,7 +236,7 @@ def main():
  for name in ['site.css','site.js','faa-premium-cover.png','case005.jpg','case006.webp','case007.webp']:
   (public/name).write_bytes((U/name).read_bytes());output['uniform/'+name]=hashlib.sha256((public/name).read_bytes()).hexdigest()
  cover_path=public/NVIDIA_COVER
- cover_path.write_bytes((NVIDIA_CONFIG/'cover.png').read_bytes())
+ cover_path.write_bytes((NVIDIA_CONFIG/'cover-web.png').read_bytes())
  output['uniform/'+NVIDIA_COVER]=hashlib.sha256(cover_path.read_bytes()).hexdigest()
  manifest={'version':'uniform-catalog-1','languages':[c for c,_ in LANGS],'books':len(CAT['books']),'cases':len(CAT['cases']),'files':output}
  (S/'uniform-manifest.json').write_text(json.dumps(manifest,indent=2),encoding='utf8')
