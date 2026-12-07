@@ -97,7 +97,7 @@ def faa_card():
 NVIDIA_ROUTE='case-studies/nvidia-the-human-attack-surface/'
 NVIDIA_TITLE='NVIDIA — The Human Attack Surface'
 NVIDIA_EDITION='EDITOR’S SPECIAL EDITION · UNNUMBERED'
-NVIDIA_COVER='nvidia-editors-special-edition-cover.png'
+NVIDIA_COVER='nvidia-editors-special-edition-cover-trimmed.png'
 NVIDIA_CONFIG=ROOT/'assets/nvidia-editors-special-edition-unnumbered'
 
 def nvidia_card(lang):
