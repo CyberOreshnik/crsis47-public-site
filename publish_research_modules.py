@@ -165,6 +165,9 @@ def main():
         html = html.replace(OLD_BACK_LINK, BASE + return_path)
         if module == "source-hub":
             html = install_public_source_records(html)
+            collection = "source-hub/etsr-003/index.html"
+            write_page(collection, Path(collection).read_text(encoding="utf-8"), hashes)
+            html = insert_after(html, r"<main>", '<p><a href="etsr-003/">ETSR-003 technical sources</a></p>', path)
         write_page(path, html, hashes)
 
     workspace = "research/dr-sankey/index.html"
