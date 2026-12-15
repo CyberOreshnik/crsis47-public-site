@@ -4,7 +4,7 @@ No network or third-party service is used during builds.
 from pathlib import Path
 from html.parser import HTMLParser
 from html import escape,unescape
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit,parse_qs
 import json,re,hashlib,sys
 from uniform.search_support import search_body,home_search,tag_glossary,make_index
 ROOT=Path(__file__).resolve().parent
@@ -100,6 +100,16 @@ NVIDIA_EDITION='EDITOR’S SPECIAL EDITION · UNNUMBERED'
 NVIDIA_COVER='nvidia-editors-special-edition-cover-trimmed.png'
 NVIDIA_CONFIG=ROOT/'assets/nvidia-editors-special-edition-unnumbered'
 
+def valid_nvidia_payhip_url(value):
+ url=urlsplit(value or '')
+ if url.scheme!='https' or url.netloc!='payhip.com' or url.fragment:
+  return False
+ if re.fullmatch(r'/b/[A-Za-z0-9]+/?',url.path) and not url.query:
+  return True
+ # Accept only the exact product-specific Payhip cart destination approved for PUB-002.
+ return (url.path=='/buy' and parse_qs(url.query,keep_blank_values=True)=={
+  's':['1'],'cart_links[]':['1ksZg'],'qty[1ksZg]':['1']})
+
 def nvidia_card(lang):
  cover=asset('uniform/'+NVIDIA_COVER)
  detail=loc(lang,NVIDIA_ROUTE)
@@ -112,11 +122,11 @@ def nvidia_detail(lang):
  settings=json.loads((NVIDIA_CONFIG/'release.json').read_text(encoding='utf8'))
  purchase_url=settings.get('payhip_product_url')
  offer='<p class="detail-note">Commercial release is on hold pending accessibility acceptance.</p>'
+ if purchase_url and not valid_nvidia_payhip_url(purchase_url):
+  raise ValueError('NVIDIA release requires an approved Payhip product or product-specific checkout URL')
  if settings.get('release_authorized') is True:
-  url=urlsplit(purchase_url or '')
-  if (url.scheme!='https' or url.netloc!='payhip.com' or
-      not re.fullmatch(r'/b/[A-Za-z0-9]+/?',url.path) or url.query or url.fragment):
-   raise ValueError('NVIDIA release requires a valid Payhip product URL')
+  if not purchase_url:
+   raise ValueError('NVIDIA release requires a configured Payhip destination')
   offer=f'<a class="button" href="{escape(purchase_url,quote=True)}">View on Payhip</a>'
  cover=asset('uniform/'+NVIDIA_COVER)
  back=loc(lang,'case-studies/')
