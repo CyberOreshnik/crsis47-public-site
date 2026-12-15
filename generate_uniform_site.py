@@ -121,7 +121,7 @@ def nvidia_card(lang):
  return ('<article class="file book-file case-file nvidia-special-edition"><div>'
          f'<span class="tag">{NVIDIA_EDITION}</span>'
          f'<div class="case-cover-frame nvidia-cover-frame"><a href="{escape(purchase_url,quote=True)}" aria-label="Open NVIDIA Editor’s Special Edition on Payhip"><img class="case-cover" src="{cover}" width="1050" height="1148" loading="lazy" alt="{NVIDIA_TITLE} cover"></a></div>'
-         f'<h3>{NVIDIA_TITLE}</h3></div><a class="collection-action" href="{escape(purchase_url,quote=True)}">View on Payhip</a></article>')
+         f'<h3><a href="{escape(purchase_url,quote=True)}">{NVIDIA_TITLE}</a></h3></div><a class="collection-action" href="{escape(purchase_url,quote=True)}">View on Payhip</a></article>')
 
 def nvidia_detail(lang):
  settings=json.loads((NVIDIA_CONFIG/'release.json').read_text(encoding='utf8'))
