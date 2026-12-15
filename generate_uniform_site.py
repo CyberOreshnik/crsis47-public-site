@@ -111,12 +111,17 @@ def valid_nvidia_payhip_url(value):
   's':['1'],'cart_links[]':['1ksZg'],'qty[1ksZg]':['1']})
 
 def nvidia_card(lang):
+ settings=json.loads((NVIDIA_CONFIG/'release.json').read_text(encoding='utf8'))
+ purchase_url=settings.get('payhip_product_url')
+ if not purchase_url or not valid_nvidia_payhip_url(purchase_url):
+  raise ValueError('NVIDIA case-study collection card requires its approved Payhip checkout destination')
  cover=asset('uniform/'+NVIDIA_COVER)
- detail=loc(lang,NVIDIA_ROUTE)
+ # The approved collection workflow sends the visitor directly from the NVIDIA
+ # case-study selection to its Payhip checkout; do not insert an internal detail page.
  return ('<article class="file book-file case-file nvidia-special-edition"><div>'
          f'<span class="tag">{NVIDIA_EDITION}</span>'
-         f'<div class="case-cover-frame nvidia-cover-frame"><img class="case-cover" src="{cover}" width="1050" height="1148" loading="lazy" alt="{NVIDIA_TITLE} cover"></div>'
-         f'<h3>{NVIDIA_TITLE}</h3></div><a class="collection-action" href="{detail}">View cover and availability</a></article>')
+         f'<div class="case-cover-frame nvidia-cover-frame"><a href="{escape(purchase_url,quote=True)}" aria-label="Open NVIDIA Editor’s Special Edition on Payhip"><img class="case-cover" src="{cover}" width="1050" height="1148" loading="lazy" alt="{NVIDIA_TITLE} cover"></a></div>'
+         f'<h3>{NVIDIA_TITLE}</h3></div><a class="collection-action" href="{escape(purchase_url,quote=True)}">View on Payhip</a></article>')
 
 def nvidia_detail(lang):
  settings=json.loads((NVIDIA_CONFIG/'release.json').read_text(encoding='utf8'))
