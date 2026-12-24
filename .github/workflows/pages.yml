@@ -14,6 +14,7 @@ jobs:
     permissions:
       contents: read
       pages: write
+      actions: read
       id-token: write
     environment:
       name: github-pages
@@ -34,6 +35,8 @@ jobs:
         run: python3 apply_frozen_website.py
       - name: Generate uniform multilingual catalog and detail pages
         run: python3 generate_uniform_site.py
+      - name: Verify case-study source registration
+        run: python3 source-hub-api/test_case_study_sources.py
       - name: Install Research & Laboratories modules into published site
         run: python3 publish_research_modules.py
       - name: Verify shared templates, catalog and translations
@@ -46,6 +49,24 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
+          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Wait for the unique Pages artifact to become visible
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_NAME: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          for attempt in $(seq 1 18); do
+            count=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=$ARTIFACT_NAME" --jq '.artifacts | map(select(.expired == false)) | length') || count=0
+            if [ "$count" = "1" ]; then exit 0; fi
+            if [ "$count" -gt 1 ]; then echo "Duplicate Pages artifacts"; exit 1; fi
+            sleep 5
+          done
+          echo "Pages artifact not visible after 90 seconds"
+          exit 1
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
