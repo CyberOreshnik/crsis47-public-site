@@ -118,3 +118,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #f1
   color: #f8aa05;
   border-color: #091d32;
 }
+
+/* Case 008 only: landscape catalog thumbnail with established dark-green/gold number tab. Full approved artwork remains on the detail page. */
+#case-studies .case-cover-frame.case008-thumbnail>a{position:relative;container-type:inline-size;direction:ltr}
+#case-studies .case-cover-frame.case008-thumbnail>a>.case-cover{position:absolute;display:block;width:109%;max-width:none;height:auto;margin:0;left:-4.5%;top:-16.7%;object-fit:initial;object-position:initial}
+#case-studies .case008-thumbnail .case-number-tab{position:absolute;z-index:1;top:0;left:0;box-sizing:border-box;width:44%;height:29%;display:flex;align-items:center;justify-content:center;background:linear-gradient(120deg,#103722,#092418);border-right:1.5px solid #b29a58;border-bottom:1.5px solid #b29a58;border-bottom-right-radius:16px;color:#f7f3e7;font:700 30px/1 Georgia,serif;font-size:16cqw;text-shadow:0 1px 2px #000;direction:ltr;pointer-events:none}

@@ -48,6 +48,9 @@ for lang in langs:
   content=(root/prefix/(route+'index.html')).read_text(encoding='utf8')
   assert content.count('href="https://payhip.com/b/eRifm"')==3,(lang,route)
   assert '/crsis47-public-site/uniform/case008.webp' in content,(lang,route)
+  assert content.count('<span class="case-number-tab" aria-hidden="true">008</span>')==1,(lang,route)
+ detail=(root/prefix/'case-studies/008-japan-fugaku/index.html').read_text(encoding='utf8')
+ assert 'case008-thumbnail' not in detail and 'case-number-tab' not in detail,lang
 print('PASS: uniform hashes, fourteen locale interfaces, locked glossary terms, no old app template and future item routes')
 
 # Search must include the current catalog and public glossary in each selected locale.
