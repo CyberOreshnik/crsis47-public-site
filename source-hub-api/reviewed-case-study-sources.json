@@ -1,0 +1,197 @@
+[
+  {
+    "case_id": "001",
+    "source_id": "CASE001-S01",
+    "title": "Security incident recovery update #4: Withdrawals resume in phases",
+    "url": "https://www.binance.com/en-GB/support/announcement/security-incident-recovery-update-4-withdrawals-resume-in-phases-2026-11-01-73911fb819b240f88b88256bdd318eda",
+    "description": "Binance · Organizational disclosure",
+    "publication_date": "2026-11-01",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Cited in published Case Study 001; current link access not independently rechecked"
+  },
+  {
+    "case_id": "001",
+    "source_id": "CASE001-S02",
+    "title": "Security incident update (2026-10-30)",
+    "url": "https://www.binance.com/en-GB/support/announcement/security-incident-update-2026-10-30-c5a8729a97ac486d963784d96c5642d7",
+    "description": "Binance · Organizational disclosure",
+    "publication_date": "2026-10-30",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Cited in published Case Study 001; current link access not independently rechecked"
+  },
+  {
+    "case_id": "001",
+    "source_id": "CASE001-S03",
+    "title": "Security incident update announcement #2 (2026-10-30)",
+    "url": "https://www.binance.com/en/square/post/382966352206379",
+    "description": "Binance Square · Organizational disclosure",
+    "publication_date": "2026-10-30",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Cited in published Case Study 001; current link access not independently rechecked"
+  },
+  {
+    "case_id": "001",
+    "source_id": "CASE001-S04",
+    "title": "North Korea responsible for $6 billion+ Binance attack",
+    "url": "https://www.fbi.gov/investigate/cyber/alerts/2026/north-korea-responsible-for-6-billion-binance-attack",
+    "description": "Federal Bureau of Investigation · Official attribution",
+    "publication_date": "2026-10-31",
+    "lenses": [
+      "Governance",
+      "Data"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Cited in published Case Study 001; current link access not independently rechecked"
+  },
+  {
+    "case_id": "001",
+    "source_id": "CASE001-S05",
+    "title": "Incident Response Recommendations and Considerations for Cybersecurity Risk Management (NIST SP 800-61 Rev. 3)",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
+    "description": "National Institute of Standards and Technology · Guidance",
+    "publication_date": "2025",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Cited in published Case Study 001; current link access not independently rechecked"
+  },
+  {
+    "case_id": "001",
+    "source_id": "CASE001-S06",
+    "title": "The largest theft in history: North Korea behind the $6.4 billion Binance hack",
+    "url": "https://www.elliptic.co/insights/binance-largest-hack-in-history/",
+    "description": "Elliptic · Industry analysis; attributed findings",
+    "publication_date": "2026-10-30",
+    "lenses": [
+      "Data",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Cited in published Case Study 001; current link access not independently rechecked"
+  },
+  {
+    "case_id": "001",
+    "source_id": "CASE001-S07",
+    "title": "Zero Trust Architecture (NIST SP 800-207)",
+    "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+    "description": "National Institute of Standards and Technology · Guidance",
+    "publication_date": "2020",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Cited in published Case Study 001; current link access not independently rechecked"
+  },
+  {
+    "case_id": "001",
+    "source_id": "CASE001-S08",
+    "title": "The Protection of Information in Computer Systems",
+    "url": "https://doi.org/10.1109/PROC.1975.9939",
+    "description": "Saltzer and Schroeder · IEEE · Scholarly reference",
+    "publication_date": "1975",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Cited in published Case Study 001; current link access not independently rechecked"
+  },
+  {
+    "case_id": "001",
+    "source_id": "CASE001-S09",
+    "title": "North Korea steals USD 6.36 billion from Binance in the largest hack in history",
+    "url": "https://www.trmlabs.com/resources/blog/north-korea-steals-usd-6-36-billion-from-binance-in-the-largest-hack-in-history",
+    "description": "TRM Labs · Industry analysis; attributed findings",
+    "publication_date": "2026-10-29",
+    "lenses": [
+      "Data",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Cited in published Case Study 001; current link access not independently rechecked"
+  },
+  {
+    "case_id": "008",
+    "source_id": "FUG-S01",
+    "title": "Notice regarding a possible personal information leak affecting Fugaku and RIKYU users following unauthorized access to the supercomputer Fugaku",
+    "url": "https://www.riken.jp/en/news_pubs/news/2026/20261116_2/index.html/",
+    "description": "RIKEN · First incident disclosure; English publication date; reported possible exposure",
+    "publication_date": "2026-11-17",
+    "lenses": [
+      "People",
+      "Governance",
+      "Data"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Public publisher record; identity verified"
+  },
+  {
+    "case_id": "008",
+    "source_id": "FUG-S02",
+    "title": "Status of the investigation into unauthorized access to the supercomputers Fugaku and RIKYU (Second notice)",
+    "url": "https://www.riken.jp/en/news_pubs/news/2026/20261120_1/index.html",
+    "description": "RIKEN · Second incident disclosure; investigation update",
+    "publication_date": "2026-11-20",
+    "lenses": [
+      "Governance",
+      "Data",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Public publisher record; identity verified"
+  },
+  {
+    "case_id": "008",
+    "source_id": "FUG-S03",
+    "title": "Unauthorized access to the Fugaku operational system: chronology, impact, response and future measures",
+    "url": "https://www.mext.go.jp/content/20261203-mxt_jyohoka01-000053694_012.pdf",
+    "description": "RIKEN Center for Computational Science · 71st HPCI Planning Promotion Committee · Material 1-2, pp. 1–7 (Japanese; translated title)",
+    "publication_date": "2026-12-03",
+    "lenses": [
+      "Governance",
+      "Data",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Public publisher record; identity verified"
+  }
+]

@@ -131,6 +131,51 @@ def install_public_source_records(html):
             raise ValueError("Government evidence links must use official HTTPS government URLs")
         records.append(dict(entry, type="Primary evidence"))
 
+    # Explicitly approved public case-study bibliography; the intake worker never publishes.
+    # One canonical URL per record; shared citations acquire additional case labels.
+    case_manifest = Path("source-hub-api/reviewed-case-study-sources.json")
+    citations = json.loads(case_manifest.read_text(encoding="utf-8"))
+    allowed = {"case_id", "source_id", "title", "url", "description", "publication_date",
+               "lenses", "type", "visibility", "publication_status", "status"}
+    # New catalog cases cannot be released without a registered public bibliography.
+    # Legacy cases 002–004 are explicit reconciliation exceptions, not accepted complete.
+    catalog = json.loads(Path("uniform/catalog.json").read_text(encoding="utf-8"))
+    indexed_cases = {entry["case_id"] for entry in citations}
+    indexed_cases.update(re.findall(r"Case Study ([0-9]{3})", " ".join(entry["description"] for entry in evidence)))
+    missing = {entry["id"] for entry in catalog["cases"]} - indexed_cases - {"002", "003", "004"}
+    if missing:
+        raise ValueError(f"Case-study source registration missing: {sorted(missing)}")
+    seen_ids = set()
+    by_url = {record["url"].rstrip("/"): record for record in records}
+    for citation in citations:
+        if set(citation) != allowed or citation["visibility"] != "public" or citation["publication_status"] != "approved":
+            raise ValueError("Unapproved or unexpected case-study source fields")
+        if not re.fullmatch(r"[0-9]{3}", citation["case_id"]) or not re.fullmatch(r"[A-Z0-9-]{1,80}", citation["source_id"]):
+            raise ValueError("Invalid case-study reference identity")
+        if citation["source_id"] in seen_ids:
+            raise ValueError("Duplicate case-study source ID")
+        seen_ids.add(citation["source_id"])
+        url = urlsplit(citation["url"])
+        if (url.scheme != "https" or not url.hostname or url.username is not None or url.password is not None
+                or url.hostname in {"localhost", "chatgpt.com", "www.chatgpt.com", "github.com", "raw.githubusercontent.com"}
+                or url.hostname.endswith((".local", ".internal"))):
+            raise ValueError("Case-study source must use public publisher HTTPS URL")
+        if citation["type"] not in {"Primary evidence", "Article", "Journal article", "Book", "Preprint"}:
+            raise ValueError("Invalid citation type")
+        if not set(citation["lenses"]) <= {"People", "Governance", "Data", "Technology"}:
+            raise ValueError("Invalid citation lenses")
+        label = f"Case Study {citation['case_id']} · {citation['source_id']}"
+        key = citation["url"].rstrip("/")
+        if key in by_url:
+            previous = by_url[key]
+            previous["description"] += " · " + label
+            previous["lenses"] = sorted(set(previous["lenses"]) | set(citation["lenses"]))
+        else:
+            record = {k: citation[k] for k in ("title", "url", "status", "publication_date", "lenses", "type")}
+            record["description"] = label + " · " + citation["description"]
+            records.append(record)
+            by_url[key] = record
+
     marker = "const records=["
     if html.count(marker) != 1:
         raise ValueError("Expected one Source Hub fallback record list")
