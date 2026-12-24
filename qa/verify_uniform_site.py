@@ -26,8 +26,8 @@ for lang in langs:
  for b in cat['books']:assert (root/prefix/'books'/b['slug']/'index.html').is_file()
  for c in cat['cases']:assert (root/prefix/'case-studies'/c['slug']/'index.html').is_file()
 spec=importlib.util.spec_from_file_location('generator','generate_uniform_site.py');g=importlib.util.module_from_spec(spec);spec.loader.exec_module(g)
-for collection,route,idval in [('cases','case-studies/','008'),('books','books/','06')]:
- sample=copy.deepcopy(g.CAT[collection][-1]);sample['id']=idval;sample['slug']='future-catalog-route-check';g.CAT[collection].append(sample)
+for collection,route,idval in [('cases','case-studies/','009'),('books','books/','06')]:
+ sample=copy.deepcopy(g.CAT[collection][-1]);sample['id']=idval;sample['slug']='future-catalog-route-check';sample.pop('direct_purchase',None);g.CAT[collection].append(sample)
  assert route+sample['slug']+'/' in g.routes()
  assert sample['slug'] in g.collection('books' if collection=='books' else 'case-studies','en',True)
  assert g.page(route+sample['slug']+'/','en')
@@ -37,6 +37,17 @@ for collection,route,idval in [('cases','case-studies/','008'),('books','books/'
  index=g.make_index(g.CAT,'en',g.T,g.loc,g.localize,(g.U/'glossary_body.html').read_text(encoding='utf8'))
  assert any(sample['slug'] in d['url'] for d in index['documents'])
  g.CAT[collection].pop()
+# Case 008 is a regular numbered edition with cover, title and purchase action linked to Payhip.
+case008=next(c for c in cat['cases'] if c['id']=='008')
+assert case008['purchase_url']=='https://payhip.com/b/eRifm' and case008['price_usd']==5
+assert case008['direct_purchase'] and case008['cover']=='uniform/case008.webp'
+assert g.casecard(case008,'en').count('href="https://payhip.com/b/eRifm"')==3
+for lang in langs:
+ prefix='' if lang=='en' else lang+'/'
+ for route in ['','case-studies/']:
+  content=(root/prefix/(route+'index.html')).read_text(encoding='utf8')
+  assert content.count('href="https://payhip.com/b/eRifm"')==3,(lang,route)
+  assert '/crsis47-public-site/uniform/case008.webp' in content,(lang,route)
 print('PASS: uniform hashes, fourteen locale interfaces, locked glossary terms, no old app template and future item routes')
 
 # Search must include the current catalog and public glossary in each selected locale.

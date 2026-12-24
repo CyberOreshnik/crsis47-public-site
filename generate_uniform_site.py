@@ -87,11 +87,13 @@ def bookcard(b,lang):
 def price_label(c):return chr(36)+format(float(c['price_usd']),'g')
 def casecard(c,lang):
  route='case-studies/'+c['slug']+'/'
- cover='<div class="case-cover-frame"><a href="'+loc(lang,route)+'" aria-label="'+escape(T('Read case details',lang))+'"><img class="case-cover" src="'+asset(c['cover'])+'" alt="'+escape(T(c['title'],lang))+'" loading="lazy"></a></div>' if c['cover'] else '<div class="case-cover-frame case-cover-pending"><span>CASE '+c['id']+'</span><strong>'+escape(T(c['title'],lang))+'</strong><small>'+escape(T('Cover awaiting approval',lang))+'</small></div>'
+ product_link=c['purchase_url'] if c.get('direct_purchase') and c['purchase_url'] else loc(lang,route)
+ link_label='View professional edition on Payhip' if c.get('direct_purchase') and c['purchase_url'] else 'Read case details'
+ cover='<div class="case-cover-frame"><a href="'+escape(product_link,quote=True)+'" aria-label="'+escape(T(link_label,lang))+'"><img class="case-cover" src="'+asset(c['cover'])+'" alt="'+escape(T(c['title'],lang))+'" loading="lazy"></a></div>' if c['cover'] else '<div class="case-cover-frame case-cover-pending"><span>CASE '+c['id']+'</span><strong>'+escape(T(c['title'],lang))+'</strong><small>'+escape(T('Cover awaiting approval',lang))+'</small></div>'
  if c['purchase_url']:action='<a href="'+c['purchase_url']+'">'+escape(T('View professional edition',lang))+' — '+price_label(c)+'</a>'
  elif c.get('article'):action='<a href="'+loc(lang,route)+'">'+escape(T('Read the free edition',lang))+'</a>'
  else:action='<a href="'+loc(lang,route)+'">'+escape(T('View case details',lang))+'</a>'
- return '<article class="file book-file case-file"><div><span class="tag">'+escape(T(c['status'],lang))+'</span>'+cover+'<h3><a href="'+loc(lang,route)+'">'+escape(T(c['title'],lang))+'</a></h3><p>'+escape(T(c['description'],lang))+'</p></div>'+action+'</article>'
+ return '<article class="file book-file case-file"><div><span class="tag">'+escape(T(c['status'],lang))+'</span>'+cover+'<h3><a href="'+escape(product_link,quote=True)+'">'+escape(T(c['title'],lang))+'</a></h3><p>'+escape(T(c['description'],lang))+'</p></div>'+action+'</article>'
 def faa_card():
  return ('<article class="file book-file case-file" style="background:#f8aa05;color:#091d32;border-color:#091d32;box-shadow:inset 0 0 0 2px #091d32,0 0 0 1px #f8aa05" aria-label="FAA Editor\'s Special Edition"><div><span class="tag" style="background:#091d32;color:#f8aa05;border-color:#091d32">EDITOR\'S SPECIAL EDITION · UNNUMBERED</span><div class="case-cover-frame" style="background:#0a1c30;box-shadow:0 0 0 4px #f8aa05"><img style="display:block;width:100%;height:100%;object-fit:contain" src="'+asset('uniform/faa-premium-cover.png')+'" width="765" height="990" loading="lazy" alt="The Modernization Accountability Gap, FAA Terminal Flight Data Manager, Editor\'s Special Edition, unnumbered"></div><h3 style="color:#091d32">FAA — The Modernization Accountability Gap</h3><p style="color:#091d32">An evidence-based investigation of FAA Terminal Flight Data Manager modernization through People, Governance, Data, and Technology (PGDT). Includes a 23-page case study, four progressive instructional packets, and a government-records disclosure. Five PDFs; 37 pages total.</p></div><a class="collection-action" style="background:#091d32;color:#f8aa05;border-color:#091d32" href="https://payhip.com/b/hq10s" rel="noopener noreferrer">Purchase professional edition — $5.00</a></article>')
 NVIDIA_ROUTE='case-studies/nvidia-the-human-attack-surface/'
@@ -248,7 +250,9 @@ def main():
  public= S/'uniform';public.mkdir(exist_ok=True)
  # Match the exact Case 007 artwork from the approved private website preview.
  assert hashlib.sha256((U/'case007.webp').read_bytes()).hexdigest()=='598cc77b4e8834a6d90cf4a8e3c741beee71c86f3446d346e35861dc6906cca8','Case 007 approved cover checksum mismatch'
- for name in ['site.css','site.js','faa-premium-cover.png','case005.jpg','case006.webp','case007.webp']:
+ # Verify the approved Case 008 storefront artwork web rendition before copying.
+ assert hashlib.sha256((U/'case008.webp').read_bytes()).hexdigest()=='bd2220bc07a921829f512182fd3003dfb5bbb36ed1658b9aa6fbba247fc11610','Case 008 approved cover rendition checksum mismatch'
+ for name in ['site.css','site.js','faa-premium-cover.png','case005.jpg','case006.webp','case007.webp','case008.webp']:
   (public/name).write_bytes((U/name).read_bytes());output['uniform/'+name]=hashlib.sha256((public/name).read_bytes()).hexdigest()
  cover_path=public/NVIDIA_COVER
  cover_path.write_bytes((NVIDIA_CONFIG/'cover-web.png').read_bytes())

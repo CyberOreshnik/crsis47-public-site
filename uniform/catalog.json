@@ -2095,6 +2095,18 @@
       "purchase_url": "https://payhip.com/b/Ctcid",
       "price_usd": 5,
       "available": true
+    },
+    {
+      "id": "008",
+      "slug": "008-japan-fugaku",
+      "title": "Japan — Fugaku",
+      "description": "Configuration exposure, credential exfiltration, and resilience in high-performance computing.",
+      "cover": "uniform/case008.webp",
+      "status": "Professional edition",
+      "purchase_url": "https://payhip.com/b/eRifm",
+      "price_usd": 5,
+      "available": true,
+      "direct_purchase": true
     }
   ]
 }
