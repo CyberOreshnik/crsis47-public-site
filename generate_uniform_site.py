@@ -85,17 +85,21 @@ def bookcard(b,lang):
  route='books/'+b['slug']+'/'
  return '<article class="file book-file"><div><span class="tag">'+escape(T('Book',lang))+' '+b['id']+'</span><a class="book-cover-link" href="'+loc(lang,route)+'"><img class="book-cover" src="'+asset(b['cover'])+'" alt="'+escape(title)+'" loading="lazy"></a><h3 data-preserved><a href="'+loc(lang,route)+'">'+escape(title)+'</a></h3><p data-preserved>'+escape(desc)+'</p></div><a class="collection-action" href="'+loc(lang,route)+'">'+escape(T('Read the synopsis',lang))+'</a></article>'
 def price_label(c):return chr(36)+format(float(c['price_usd']),'g')
+def case_photo_credit(c,lang):
+ credit=c.get('photo_credit')
+ if not credit:return ''
+ return ('<small class="case-photo-credit"><span>'+escape(T('Photo credit',lang))+': <a href="'+escape(credit['source_url'],quote=True)+'">'+escape(credit['author'])+' · Wikimedia Commons · '+str(credit['year'])+'</a> · <a href="'+escape(credit['license_url'],quote=True)+'">CC BY 4.0</a></span><span>'+escape(T('Number overlay added; illustrative, not the outage location.',lang))+'</span><span>'+escape(T('Independent publication; not affiliated with, authorized, sponsored, or approved by Microsoft.',lang))+'</span></small>')
 def casecard(c,lang):
  route='case-studies/'+c['slug']+'/'
  product_link=c['purchase_url'] if c.get('direct_purchase') and c['purchase_url'] else loc(lang,route)
  link_label='View professional edition on Payhip' if c.get('direct_purchase') and c['purchase_url'] else 'Read case details'
- frame_class='case-cover-frame case008-thumbnail' if c['id']=='008' else 'case-cover-frame'
+ frame_class='case-cover-frame case008-thumbnail' if c['id']=='008' else ('case-cover-frame case009-thumbnail' if c['id']=='009' else 'case-cover-frame')
  number_badge='<span class="case-number-tab" aria-hidden="true">008</span>' if c['id']=='008' else ''
  cover='<div class="'+frame_class+'"><a href="'+escape(product_link,quote=True)+'" aria-label="'+escape(T(link_label,lang))+'"><img class="case-cover" src="'+asset(c['cover'])+'" alt="'+escape(T(c['title'],lang))+'" loading="lazy">'+number_badge+'</a></div>' if c['cover'] else '<div class="case-cover-frame case-cover-pending"><span>CASE '+c['id']+'</span><strong>'+escape(T(c['title'],lang))+'</strong><small>'+escape(T('Cover awaiting approval',lang))+'</small></div>'
  if c['purchase_url']:action='<a href="'+c['purchase_url']+'">'+escape(T('View professional edition',lang))+' — '+price_label(c)+'</a>'
  elif c.get('article'):action='<a href="'+loc(lang,route)+'">'+escape(T('Read the free edition',lang))+'</a>'
  else:action='<a href="'+loc(lang,route)+'">'+escape(T('View case details',lang))+'</a>'
- return '<article class="file book-file case-file"><div><span class="tag">'+escape(T(c['status'],lang))+'</span>'+cover+'<h3><a href="'+escape(product_link,quote=True)+'">'+escape(T(c['title'],lang))+'</a></h3><p>'+escape(T(c['description'],lang))+'</p></div>'+action+'</article>'
+ return '<article class="file book-file case-file"><div><span class="tag">'+escape(T(c['status'],lang))+'</span>'+cover+'<h3><a href="'+escape(product_link,quote=True)+'">'+escape(T(c['title'],lang))+'</a></h3><p>'+escape(T(c['description'],lang))+'</p>'+case_photo_credit(c,lang)+'</div>'+action+'</article>'
 def faa_card():
  return ('<article class="file book-file case-file" style="background:#f8aa05;color:#091d32;border-color:#091d32;box-shadow:inset 0 0 0 2px #091d32,0 0 0 1px #f8aa05" aria-label="FAA Editor\'s Special Edition"><div><span class="tag" style="background:#091d32;color:#f8aa05;border-color:#091d32">EDITOR\'S SPECIAL EDITION · UNNUMBERED</span><div class="case-cover-frame" style="background:#0a1c30;box-shadow:0 0 0 4px #f8aa05"><img style="display:block;width:100%;height:100%;object-fit:contain" src="'+asset('uniform/faa-premium-cover.png')+'" width="765" height="990" loading="lazy" alt="The Modernization Accountability Gap, FAA Terminal Flight Data Manager, Editor\'s Special Edition, unnumbered"></div><h3 style="color:#091d32">FAA — The Modernization Accountability Gap</h3><p style="color:#091d32">An evidence-based investigation of FAA Terminal Flight Data Manager modernization through People, Governance, Data, and Technology (PGDT). Includes a 23-page case study, four progressive instructional packets, and a government-records disclosure. Five PDFs; 37 pages total.</p></div><a class="collection-action" style="background:#091d32;color:#f8aa05;border-color:#091d32" href="https://payhip.com/b/hq10s" rel="noopener noreferrer">Purchase professional edition — $5.00</a></article>')
 NVIDIA_ROUTE='case-studies/nvidia-the-human-attack-surface/'
@@ -172,7 +176,7 @@ def detail_case(c,lang):
   body+='<p>'+escape(T('English professional edition · Digital download',lang))+' · '+price_label(c)+' USD</p><a class="button" href="'+c['purchase_url']+'">'+escape(T('View professional edition on Payhip',lang))+'</a><p class="detail-note">'+escape(T('Purchase and download through Payhip. Product language, included files and any applicable taxes are stated there.',lang))+'</p>'
  else:
   body+='<p class="detail-note">'+escape(T(c.get('availability_note','This edition is in development or editorial review. It is not yet offered for purchase.'),lang))+'</p>'
- visual='<div class="case-cover-frame detail-case-cover"><img class="case-cover" src="'+asset(c['cover'])+'" alt="'+escape(T(c['title'],lang))+'"></div>' if c['cover'] else ''
+ visual='<div><div class="case-cover-frame detail-case-cover'+(' case009-thumbnail' if c.get('photo_credit') else '')+'"><img class="case-cover" src="'+asset(c['cover'])+'" alt="'+escape(T(c['title'],lang))+'"></div>'+case_photo_credit(c,lang)+'</div>' if c.get('photo_credit') else ('<div class="case-cover-frame detail-case-cover"><img class="case-cover" src="'+asset(c['cover'])+'" alt="'+escape(T(c['title'],lang))+'"></div>' if c['cover'] else '')
  return '<section class="wrap detail-page" id="case-studies">'+back+'<div class="case-detail-layout"><div>'+title+body+'</div>'+visual+'</div><div class="detail-tools"><a class="button secondary" href="'+loc(lang,'case-studies/')+'">'+escape(T('Browse all case studies',lang))+'</a></div></section>'
 def standalone(name,lang):
  raw=CONTENT['sections'][name]
@@ -208,7 +212,7 @@ def page(route,lang):
  note='' if lang=='en' else '<div class="translation-note">'+escape(T('Machine-assisted translation. The English original governs technical terminology. Product language is stated separately.',lang))+' <a href="'+loc('en',route)+'" lang="en">English</a></div>'
  alternates=''.join('<link rel="alternate" hreflang="'+c+'" href="https://cyberoreshnik.github.io'+loc(c,route)+'">' for c,_ in LANGS)
  footer='<footer class="footer"><a href="'+loc(lang)+'">CRSIS-47 · The Evidence Chamber</a><p>'+escape(T('Where Evidence Becomes Judgment',lang))+'</p><a href="#top">'+escape(T('Return to top',lang))+' ↑</a></footer>'
- return '<!doctype html><html lang="'+lang+'" dir="'+('rtl' if rtl else 'ltr')+'"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+escape(title_for(route,lang))+'</title><link rel="canonical" href="https://cyberoreshnik.github.io'+loc(lang,route)+'">'+alternates+'<link rel="icon" type="image/png" href="'+asset('shield.png')+'"><link rel="stylesheet" href="'+asset('uniform/site.css')+'?v=case008-number-tab-2"><script src="'+asset('uniform/site.js')+'" defer></script></head><body id="top"><a class="skip-link" href="#main">'+escape(T('Skip to content',lang))+'</a>'+nav(lang,route)+note+'<main id="main">'+body+'</main>'+footer+'</body></html>'
+ return '<!doctype html><html lang="'+lang+'" dir="'+('rtl' if rtl else 'ltr')+'"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+escape(title_for(route,lang))+'</title><link rel="canonical" href="https://cyberoreshnik.github.io'+loc(lang,route)+'">'+alternates+'<link rel="icon" type="image/png" href="'+asset('shield.png')+'"><link rel="stylesheet" href="'+asset('uniform/site.css')+'?v=case009-cover-1"><script src="'+asset('uniform/site.js')+'" defer></script></head><body id="top"><a class="skip-link" href="#main">'+escape(T('Skip to content',lang))+'</a>'+nav(lang,route)+note+'<main id="main">'+body+'</main>'+footer+'</body></html>'
 def routes():return ['', 'books/','case-studies/','research/','about/','contact/','updates/','glossary.html','search/',NVIDIA_ROUTE]+['books/'+b['slug']+'/' for b in CAT['books']]+['case-studies/'+c['slug']+'/' for c in CAT['cases']]
 def target(lang,route):
  prefix='' if lang=='en' else lang+'/'
@@ -254,7 +258,9 @@ def main():
  assert hashlib.sha256((U/'case007.webp').read_bytes()).hexdigest()=='598cc77b4e8834a6d90cf4a8e3c741beee71c86f3446d346e35861dc6906cca8','Case 007 approved cover checksum mismatch'
  # Verify the approved Case 008 storefront artwork web rendition before copying.
  assert hashlib.sha256((U/'case008.webp').read_bytes()).hexdigest()=='bd2220bc07a921829f512182fd3003dfb5bbb36ed1658b9aa6fbba247fc11610','Case 008 approved cover rendition checksum mismatch'
- for name in ['site.css','site.js','faa-premium-cover.png','case005.jpg','case006.webp','case007.webp','case008.webp']:
+ # Verify the authorized CS009 4:3 web rendition (number overlay is baked into approved artwork).
+ assert hashlib.sha256((U/'case009.webp').read_bytes()).hexdigest()=='6ffc2f53ce4d9ac3d85b7e00ddb128fbe9a508772fecd18b97651d739186a2c9','Case 009 approved cover rendition checksum mismatch'
+ for name in ['site.css','site.js','faa-premium-cover.png','case005.jpg','case006.webp','case007.webp','case008.webp','case009.webp']:
   (public/name).write_bytes((U/name).read_bytes());output['uniform/'+name]=hashlib.sha256((public/name).read_bytes()).hexdigest()
  cover_path=public/NVIDIA_COVER
  cover_path.write_bytes((NVIDIA_CONFIG/'cover-web.png').read_bytes())

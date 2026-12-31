@@ -193,5 +193,472 @@
     "visibility": "public",
     "publication_status": "approved",
     "status": "Public publisher record; identity verified"
+  },
+  {
+    "case_id": "009",
+    "source_id": "CASE009-S01",
+    "title": "Post Incident Report for Microsoft 365 (EX1550543/MO1550821)",
+    "url": "https://www.365fanatic.com/wp-content/uploads/2026/11/postincidentreport-mo1550821.pdf",
+    "description": "Microsoft · 20 November 2026 report reproduced by 365fanatic; alternate public mirror: https://tianyin.github.io/misc/pir_microsoft_365_11-12-2026.pdf",
+    "publication_date": "2026-11-20",
+    "lenses": [
+      "Governance",
+      "Data",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Vendor-authored report in third-party reproduction, not authenticated tenant original; December revision not obtained or appraised; independent findings not established; two public 15-page mirrors opened 31 December, report title and 20 November date observed"
+  },
+  {
+    "case_id": "009",
+    "source_id": "CASE009-S02",
+    "title": "Outlook outage updates: Microsoft apologizes for email disruption, says there was no hack",
+    "url": "https://abcnews.com/US/outlook-down-microsoft-outage-reported-mail/story?id=138088203",
+    "description": "ABC News · Reporting vendor statements",
+    "publication_date": "2026-11-13",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Cited secondary reporting; no independent forensic confirmation; publisher title and date observed 31 December"
+  },
+  {
+    "case_id": "009",
+    "source_id": "CASE009-S03",
+    "title": "‘A huge pain in the ass’: Microsoft 365 starts to recover after a day of global email turmoil",
+    "url": "https://www.geekwire.com/2026/a-huge-pain-in-the-ass-microsoft-365-starts-to-recover-after-a-daylong-global-email-blackout/",
+    "description": "T. Bishop · GeekWire; cited in manuscript as “Microsoft 365 starts to recover after a daylong global email blackout”",
+    "publication_date": "2026-11-13",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Cited recovery reporting; no mission-level recovery verification; publisher page identity and date observed 31 December; published headline differs slightly from manuscript citation"
+  },
+  {
+    "case_id": "009",
+    "source_id": "CASE009-S04",
+    "title": "Microsoft’s Incident Reports for PennO365",
+    "url": "https://mailservices.isc.upenn.edu/computing/email/penno365/alerts/ms-incidents.html",
+    "description": "University of Pennsylvania · Institutional reproduction; observations on 13 and 15 November and 19 December 2026",
+    "publication_date": null,
+    "lenses": [
+      "Governance",
+      "Data",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Institutional notice reproduces vendor reports; not independent corroboration; publication date not specified; institutional rolling 30-day extract opened 31 December; historical November/December observations not separately verified"
+  },
+  {
+    "case_id": "009",
+    "source_id": "CASE009-S05",
+    "title": "November 13, 2026 Microsoft 365 Outage (MO1550821) Restored",
+    "url": "https://thersac.icts.thers.ac.jp/hc/en-us/articles/64262985209881-November-13-2026-Microsoft-365-Outage-MO1550821-Restored",
+    "description": "THERS · Institutional restoration notice",
+    "publication_date": "2026-11-14",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Institutional notice; service restoration does not establish all customer recovery; THERS notice title and incident ID observed 31 December"
+  },
+  {
+    "case_id": "009",
+    "source_id": "CASE009-S06",
+    "title": "Microsoft 365 outage: what went wrong, in plain English",
+    "url": "https://office-watch.com/2026/microsoft-365-outage-explained/",
+    "description": "Office Watch · Secondary commentary; cited in manuscript as “Microsoft 365 outage explained”",
+    "publication_date": "2026-11-16",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Cited secondary report; publisher title and date observed 31 December; published headline differs slightly from manuscript citation"
+  },
+  {
+    "case_id": "009",
+    "source_id": "CASE009-S07",
+    "title": "Microsoft Outlook Outage Analysis: November 12–13, 2026",
+    "url": "https://www.thousandeyes.com/blog/microsoft-365-outage-analysis-november-12-2026",
+    "description": "Cisco ThousandEyes · External network analysis; retrieved 18 November 2026; cited in manuscript as “Microsoft 365 outage analysis: November 12, 2026”",
+    "publication_date": null,
+    "lenses": [
+      "Data",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Cited external analysis; publication date not supplied; not provider-internal telemetry; provider page identity observed 31 December; published headline differs slightly from manuscript citation"
+  },
+  {
+    "case_id": "009",
+    "source_id": "CASE009-S08",
+    "title": "High volume phishing campaign uses Microsoft 365 outage lures to target multiple industry sectors",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2/",
+    "description": "Microsoft Security · Outage-themed phishing report",
+    "publication_date": "2026-11-16",
+    "lenses": [
+      "People",
+      "Governance",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Vendor security report, separate from technical cause of outage; Microsoft Security title and date observed 31 December"
+  },
+  {
+    "case_id": "009",
+    "source_id": "CASE009-S09",
+    "title": "Microsoft’s final Outlook outage report details testing gaps and safeguards that backfired",
+    "url": "https://www.geekwire.com/2026/microsofts-final-outlook-outage-report-details-testing-gaps-and-safeguards-that-backfired/",
+    "description": "T. Bishop · GeekWire",
+    "publication_date": "2026-11-21",
+    "lenses": [
+      "Governance",
+      "Data",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Cited reporting on provider report; not independent confirmation; publisher title, author and date observed 31 December"
+  },
+  {
+    "case_id": "009",
+    "source_id": "CASE009-S10",
+    "title": "MO1550821 status and update notice",
+    "url": "https://m365archive.com/health/MO1550821/",
+    "description": "M365 Archive · Third-party status mirror; 18–19 December 2026",
+    "publication_date": "2026-12",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Status and update notice only; revised PIR body not obtained; public mirror opened 31 December, reports updated PIR 18 December and latest notice 19 December; original not obtained"
+  },
+  {
+    "case_id": "009",
+    "source_id": "CASE009-S11",
+    "title": "Microsoft declares Code Red after historic outage, internal memos show",
+    "url": "https://www.reuters.com/business/microsoft-declares-code-red-after-historic-outage-internal-memos-show-2026-11-24/",
+    "description": "Reuters · Reporting on internal memoranda",
+    "publication_date": "2026-11-24",
+    "lenses": [
+      "People",
+      "Governance",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Manuscript consulted indexed text; underlying memos not held; publisher locator did not open in this source check; access remains unverified"
+  },
+  {
+    "case_id": "009",
+    "source_id": "CASE009-S12",
+    "title": "Microsoft declares internal Code Red after nearly 24-hour Microsoft 365 outage",
+    "url": "https://siliconangle.com/2026/11/24/microsoft-declares-internal-code-red-after-nearly-24-hour-microsoft-365-outage/",
+    "description": "D. Riley · SiliconANGLE; comments on Reuters account",
+    "publication_date": "2026-11-24",
+    "lenses": [
+      "People",
+      "Governance",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Secondary reporting on Reuters account; not independent evidence of memoranda; publisher title, author and date observed 31 December"
+  },
+  {
+    "case_id": "009",
+    "source_id": "CASE009-S13",
+    "title": "UPDATE: Microsoft 365 services gradually coming back online",
+    "url": "https://news.utsa.edu/2026/11/microsoft-outage/",
+    "description": "University of Texas at San Antonio · Institutional service notice",
+    "publication_date": "2026-11-13",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Institutional notice; local observations do not establish aggregate mission recovery; institutional notice title observed 31 December"
+  },
+  {
+    "case_id": "009",
+    "source_id": "CASE009-S14",
+    "title": "Normal Accidents: Living with High-Risk Technologies",
+    "url": "https://press.princeton.edu/books/paperback/9780691004129/normal-accidents",
+    "description": "Charles Perrow · Princeton University Press; updated edition",
+    "publication_date": "1999",
+    "lenses": [
+      "People",
+      "Governance",
+      "Technology"
+    ],
+    "type": "Book",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Access-limited foundational reference; not fully appraised; publisher title, author, edition and publication date observed 31 December"
+  },
+  {
+    "case_id": "009",
+    "source_id": "CASE009-S15",
+    "title": "Managing the Unexpected: Sustained Performance in a Complex World",
+    "url": "https://www.wiley.com/en-us/shop/general-introductory-business-management/managing-the-unexpected-sustained-performance-in-a-complex-world-3rd-edition-p-9781118862414",
+    "description": "Weick and Sutcliffe · Jossey-Bass; third edition",
+    "publication_date": "2015",
+    "lenses": [
+      "People",
+      "Governance",
+      "Technology"
+    ],
+    "type": "Book",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Access-limited foundational reference; not fully appraised; publisher locator did not open in this source check; access remains unverified"
+  },
+  {
+    "case_id": "009",
+    "source_id": "CASE009-S16",
+    "title": "A New Accident Model for Engineering Safer Systems",
+    "url": "https://doi.org/10.1016/S0925-7535(03)00047-X",
+    "description": "Leveson · Safety Science 42(4), 237–270",
+    "publication_date": "2004",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ],
+    "type": "Journal article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Scholarly theoretical context; not incident verification; publisher search result title identified 31 December, DOI locator did not open; full text not independently appraised"
+  },
+  {
+    "case_id": "009",
+    "source_id": "CASE009-S17",
+    "title": "Four Concepts for Resilience and the Implications for the Future of Resilience Engineering",
+    "url": "https://doi.org/10.1016/j.ress.2015.03.018",
+    "description": "Woods · Reliability Engineering & System Safety 141, 5–9",
+    "publication_date": "2015",
+    "lenses": [
+      "People",
+      "Governance",
+      "Technology"
+    ],
+    "type": "Journal article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Publisher title, author and DOI observed 31 December; access-limited publisher page; not incident verification"
+  },
+  {
+    "case_id": "009",
+    "source_id": "CASE009-S18",
+    "title": "Catastrophic Cascade of Failures in Interdependent Networks",
+    "url": "https://doi.org/10.1038/nature08932",
+    "description": "Buldyrev et al. · Nature 464, 1025–1028; author preprint appraised: https://arxiv.org/abs/0907.1182",
+    "publication_date": "2010",
+    "lenses": [
+      "Data",
+      "Technology"
+    ],
+    "type": "Journal article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Manuscript appraisal used 2009 author preprint; final article full text not appraised; publisher search record matches title/DOI, author preprint abstract opened 31 December; final full text remains unappraised"
+  },
+  {
+    "case_id": "009",
+    "source_id": "CASE009-S19",
+    "title": "Why Do Internet Services Fail, and What Can Be Done About It?",
+    "url": "https://www.usenix.org/legacy/publications/library/proceedings/usits03/tech/full_papers/oppenheimer/oppenheimer_html/index.html",
+    "description": "Oppenheimer et al. · 4th USENIX Symposium on Internet Technologies and Systems, 1–16",
+    "publication_date": "2003",
+    "lenses": [
+      "People",
+      "Governance",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Cited conference paper; no incident-specific verification; official USENIX proceedings title, authors and pages observed 31 December"
+  },
+  {
+    "case_id": "009",
+    "source_id": "CASE009-S20",
+    "title": "Simple Testing Can Prevent Most Critical Failures: An Analysis of Production Failures in Distributed Data-Intensive Systems",
+    "url": "https://www.usenix.org/system/files/conference/osdi14/osdi14-paper-yuan.pdf",
+    "description": "Yuan et al. · 11th USENIX Symposium on Operating Systems Design and Implementation",
+    "publication_date": "2014",
+    "lenses": [
+      "Governance",
+      "Data",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Cited conference paper; no incident-specific verification; publisher PDF locator did not open in this source check; access remains unverified"
+  },
+  {
+    "case_id": "009",
+    "source_id": "CASE009-S21",
+    "title": "Why Does the Cloud Stop Computing? Lessons from Hundreds of Service Outages",
+    "url": "https://doi.org/10.1145/2987550.2987583",
+    "description": "Gunawi et al. · Seventh ACM Symposium on Cloud Computing, 1–16",
+    "publication_date": "2016",
+    "lenses": [
+      "Governance",
+      "Data",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Cited conference paper; no incident-specific verification; DOI locator did not open in this source check; access remains unverified"
+  },
+  {
+    "case_id": "009",
+    "source_id": "CASE009-S22",
+    "title": "How to Fight Production Incidents? An Empirical Study on a Large-Scale Cloud Service",
+    "url": "https://doi.org/10.1145/3542929.3563482",
+    "description": "Ghosh et al. · ACM Symposium on Cloud Computing, 126–141",
+    "publication_date": "2022",
+    "lenses": [
+      "People",
+      "Governance",
+      "Data",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Cited conference paper; no incident-specific verification; DOI locator did not open in this source check; access remains unverified"
+  },
+  {
+    "case_id": "009",
+    "source_id": "CASE009-S23",
+    "title": "Efficient Exposure of Partial Failure Bugs in Distributed Systems with Inferred Abstract States",
+    "url": "https://www.usenix.org/conference/nsdi24/presentation/wu-haoze",
+    "description": "Wu et al. · 21st USENIX Symposium on Networked Systems Design and Implementation, 1267–1283",
+    "publication_date": "2024",
+    "lenses": [
+      "Data",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Cited conference paper; no incident-specific verification; official USENIX conference title and authors observed 31 December"
+  },
+  {
+    "case_id": "009",
+    "source_id": "CASE009-S24",
+    "title": "Addressing Cascading Failures",
+    "url": "https://sre.google/sre-book/addressing-cascading-failures/",
+    "description": "Ulrich · Site Reliability Engineering: How Google Runs Production Systems; practitioner chapter",
+    "publication_date": "2016",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ],
+    "type": "Book",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Cited practitioner guidance; not incident verification; Google SRE chapter title observed 31 December"
+  },
+  {
+    "case_id": "009",
+    "source_id": "CASE009-S25",
+    "title": "Developing Cyber-Resilient Systems: A Systems Security Engineering Approach",
+    "url": "https://doi.org/10.6028/NIST.SP.800-160v2r1",
+    "description": "NIST · SP 800-160 Vol. 2 Rev. 1",
+    "publication_date": "2021",
+    "lenses": [
+      "Governance",
+      "Data",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Targeted sections appraised; no compliance claim; DOI locator did not open in this source check; access remains unverified"
+  },
+  {
+    "case_id": "009",
+    "source_id": "CASE009-S26",
+    "title": "Guide for Cybersecurity Event Recovery",
+    "url": "https://doi.org/10.6028/NIST.SP.800-184",
+    "description": "NIST · SP 800-184",
+    "publication_date": "2016",
+    "lenses": [
+      "People",
+      "Governance",
+      "Data",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Official NIST PDF title, publication year and DOI observed 31 December; targeted sections appraised in manuscript; no compliance claim"
+  },
+  {
+    "case_id": "009",
+    "source_id": "CASE009-S27",
+    "title": "Scoping review of peer-reviewed empirical studies on implementing high reliability organisation theory",
+    "url": "https://doi.org/10.1016/j.ssci.2023.106178",
+    "description": "Dwyer et al. · Safety Science 164, 106178",
+    "publication_date": "2023",
+    "lenses": [
+      "People",
+      "Governance",
+      "Technology"
+    ],
+    "type": "Journal article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Supplementary scholarly work; not incident verification; DOI locator did not open in this source check; access remains unverified"
+  },
+  {
+    "case_id": "009",
+    "source_id": "CASE009-S28",
+    "title": "Common Cause Failures and Ultra Reliability",
+    "url": "https://ntrs.nasa.gov/citations/20160005837",
+    "description": "Jones · International Conference on Environmental Systems; NASA NTRS 20160005837",
+    "publication_date": "2012",
+    "lenses": [
+      "Governance",
+      "Data",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Supplementary scholarly work; not incident verification; NASA NTRS locator did not open in this source check; access remains unverified"
   }
 ]

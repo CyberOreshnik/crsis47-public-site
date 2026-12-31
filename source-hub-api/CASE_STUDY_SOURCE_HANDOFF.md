@@ -19,3 +19,9 @@ The real research-tool-to-intake connection is still not global. This handoff is
 - 005–007: existing reviewed government source collections (3/25/4 rows respectively), preserved as-is; manuscript-by-manuscript completeness not yet demonstrated.
 - 008: three public publisher references FUG-S01 to FUG-S03 from the checksum-matched v1.3 case-study manuscript; publisher identity checked. Three internal reference groups excluded. Source listing alone does not approve the customer package or release it.
 - Today's private GTCIP intelligence is not admitted to the public site.
+
+## December 31, 2026 — Case Study 009
+
+- 009: 28 numbered public bibliography works in the reviewed professional edition (references pp. 34–36), registered as CASE009-S01–S28. The first report entry preserves both third-party mirror locators; the interdependent networks study preserves the final DOI and the appraised author-preprint locator. No copies, restricted research, instructor-only material, or private records are included.
+- Targeted publisher/locator rechecks are recorded per row. They establish only observed identity metadata, not independent full-text appraisal or source authenticity; inaccessible locators remain labeled as such. The 20 November Microsoft report is available through two unauthenticated third-party mirrors; the 18 December revised report body is not obtained. The rolling PennO365 feed does not independently verify historical extracts. Three publisher headline variants are explicitly reconciled with the manuscript wording. Foundational books and final interdependent-networks article retain appraisal limits.
+- This registration supplies public bibliographic metadata only; it does not establish independent scientific acceptance, incident-cause verification, or validation of the decision-assurance method.

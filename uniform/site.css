@@ -123,3 +123,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #f1
 #case-studies .case-cover-frame.case008-thumbnail>a{position:relative;container-type:inline-size;direction:ltr}
 #case-studies .case-cover-frame.case008-thumbnail>a>.case-cover{position:absolute;display:block;width:109%;max-width:none;height:auto;margin:0;left:-4.5%;top:-16.7%;object-fit:initial;object-position:initial}
 #case-studies .case008-thumbnail .case-number-tab{position:absolute;z-index:1;top:0;left:0;box-sizing:border-box;width:44%;height:29%;display:flex;align-items:center;justify-content:center;background:linear-gradient(120deg,#103722,#092418);border-right:1.5px solid #b29a58;border-bottom:1.5px solid #b29a58;border-bottom-right-radius:16px;color:#f7f3e7;font:700 30px/1 "Times New Roman",Georgia,serif;font-size:16cqw;font-variant-numeric:lining-nums tabular-nums;text-shadow:0 1px 2px #000;direction:ltr;pointer-events:none}
+
+/* CS009: preserve the full approved 4:3 artwork (baked-in number tab). */
+#case-studies .case-cover-frame.case009-thumbnail>a>.case-cover,#case-studies .case009-thumbnail>.case-cover{height:100%;width:100%;margin:0;object-fit:contain;object-position:center}
+.case-photo-credit{display:block;font:11px/1.45 Arial,sans-serif;color:#c8d1de;margin:9px 0 0;overflow-wrap:anywhere}
+.case-photo-credit span{display:block;margin:0 0 5px}.case-photo-credit a{color:#f1d39b;text-decoration:underline;text-underline-offset:2px}

@@ -19,9 +19,9 @@ with tempfile.TemporaryDirectory() as tmp:
         shutil.copyfile(ROOT / p, dest)
     stub = "const records=["
     generated = publish.install_public_source_records(stub)
-    for case in ("001", "005", "006", "007", "008"):
+    for case in ("001", "005", "006", "007", "008", "009"):
         assert "Case Study " + case in generated, case
-    for sid in ("FUG-S01", "FUG-S02", "FUG-S03"):
+    for sid in ("FUG-S01", "FUG-S02", "FUG-S03", *(f"CASE009-S{i:02}" for i in range(1, 29))):
         assert generated.count(sid) == 1, sid
     assert generated.count("https://doi.org/10.1109/PROC.1975.9939") == 1
     manifest = Path("source-hub-api/reviewed-case-study-sources.json")
@@ -36,12 +36,12 @@ with tempfile.TemporaryDirectory() as tmp:
     manifest.write_text(json.dumps(original))
     catalog = Path("uniform/catalog.json")
     c = json.loads(catalog.read_text())
-    c["cases"].append({"id": "009"})
+    c["cases"].append({"id": "010"})
     catalog.write_text(json.dumps(c))
     try:
         publish.install_public_source_records(stub)
     except ValueError as e:
-        assert "009" in str(e)
+        assert "010" in str(e)
     else:
         raise AssertionError("Unregistered new case accepted")
 print("PASS: public case bibliography inclusion, shared DOI deduplication, private-source rejection, new case gate")

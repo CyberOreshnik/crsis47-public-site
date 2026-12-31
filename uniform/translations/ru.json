@@ -295,5 +295,10 @@
   "France — The Invisible Saboteur": "Франция — Невидимый диверсант",
   "Refrigeration sabotage, cold-chain disruption, and the decision to warn other stores.": "Саботаж холодильных систем, нарушение холодовой цепи и решение предупредить другие магазины.",
   "Japan — Fugaku": "Япония — Fugaku",
-  "Configuration exposure, credential exfiltration, and resilience in high-performance computing.": "Риски конфигурации, эксфильтрация учётных данных и устойчивость высокопроизводительных вычислений."
+  "Configuration exposure, credential exfiltration, and resilience in high-performance computing.": "Риски конфигурации, эксфильтрация учётных данных и устойчивость высокопроизводительных вычислений.",
+  "When the Cloud Goes Dark — Microsoft 365 outage": "Когда облако гаснет — сбой Microsoft 365",
+  "Shared service dependencies, cascading failure, and the distinction between restored access and verified recovery.": "Общие зависимости сервисов, каскадные сбои и различие между восстановленным доступом и подтверждённым восстановлением.",
+  "Photo credit": "Автор фотографии",
+  "Number overlay added; illustrative, not the outage location.": "Номер наложен на изображение; это иллюстрация, а не место сбоя.",
+  "Independent publication; not affiliated with, authorized, sponsored, or approved by Microsoft.": "Независимое издание; не связано с Microsoft, не авторизовано, не спонсируется и не одобрено компанией."
 }

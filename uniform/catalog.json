@@ -2107,6 +2107,27 @@
       "price_usd": 5,
       "available": true,
       "direct_purchase": true
+    },
+    {
+      "id": "009",
+      "slug": "009-when-the-cloud-goes-dark",
+      "title": "When the Cloud Goes Dark — Microsoft 365 outage",
+      "description": "Shared service dependencies, cascading failure, and the distinction between restored access and verified recovery.",
+      "cover": "uniform/case009.webp",
+      "status": "Professional edition",
+      "purchase_url": "https://payhip.com/b/K9hyW",
+      "price_usd": 5,
+      "available": true,
+      "direct_purchase": true,
+      "keywords": ["Microsoft 365", "cloud outage", "cascading failure", "incident response", "recovery assurance"],
+      "photo_credit": {
+        "author": "Tedder",
+        "year": 2025,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Wenatchee_washington_azure_datacenter_aerial_1.jpg",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source_sha256": "baf202c4026419dbc24efbb710de792d307e9dec59491278d12e2972748ba313",
+        "approved_tile_sha256": "38ec8601674f7c5507fc77c5f4d8a1526e4b5d416599ffe951d891da503294bc"
+      }
     }
   ]
 }

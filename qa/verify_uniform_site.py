@@ -26,7 +26,7 @@ for lang in langs:
  for b in cat['books']:assert (root/prefix/'books'/b['slug']/'index.html').is_file()
  for c in cat['cases']:assert (root/prefix/'case-studies'/c['slug']/'index.html').is_file()
 spec=importlib.util.spec_from_file_location('generator','generate_uniform_site.py');g=importlib.util.module_from_spec(spec);spec.loader.exec_module(g)
-for collection,route,idval in [('cases','case-studies/','009'),('books','books/','06')]:
+for collection,route,idval in [('cases','case-studies/','010'),('books','books/','06')]:
  sample=copy.deepcopy(g.CAT[collection][-1]);sample['id']=idval;sample['slug']='future-catalog-route-check';sample.pop('direct_purchase',None);g.CAT[collection].append(sample)
  assert route+sample['slug']+'/' in g.routes()
  assert sample['slug'] in g.collection('books' if collection=='books' else 'case-studies','en',True)
@@ -51,6 +51,21 @@ for lang in langs:
   assert content.count('<span class="case-number-tab" aria-hidden="true">008</span>')==1,(lang,route)
  detail=(root/prefix/'case-studies/008-japan-fugaku/index.html').read_text(encoding='utf8')
  assert 'case008-thumbnail' not in detail and 'case-number-tab' not in detail,lang
+# CS009 is a direct-purchase, numbered, licensed artwork edition.
+case009=next(c for c in cat['cases'] if c['id']=='009')
+assert case009['purchase_url']=='https://payhip.com/b/K9hyW' and case009['price_usd']==5
+assert case009['direct_purchase'] and case009['cover']=='uniform/case009.webp'
+assert g.casecard(case009,'en').count('href="https://payhip.com/b/K9hyW"')==3
+for lang in langs:
+ prefix='' if lang=='en' else lang+'/'
+ for route in ['','case-studies/']:
+  content=(root/prefix/(route+'index.html')).read_text(encoding='utf8')
+  assert content.count('href="https://payhip.com/b/K9hyW"')==3,(lang,route)
+  assert '/crsis47-public-site/uniform/case009.webp' in content,(lang,route)
+  for field in ['source_url','license_url']:assert case009['photo_credit'][field] in content,(lang,route,field)
+ detail=(root/prefix/'case-studies/009-when-the-cloud-goes-dark/index.html').read_text(encoding='utf8')
+ assert 'https://payhip.com/b/K9hyW' in detail
+ for field in ['source_url','license_url']:assert case009['photo_credit'][field] in detail,(lang,field)
 print('PASS: uniform hashes, fourteen locale interfaces, locked glossary terms, no old app template and future item routes')
 
 # Search must include the current catalog and public glossary in each selected locale.
