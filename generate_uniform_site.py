@@ -153,9 +153,11 @@ def cabinet(kind,lang,shelf=True):
  cards=''
  for i,item in enumerate(items):
   cards+=bookcard(item,lang) if kind=='books' else casecard(item,lang)
-  if kind=='case-studies' and str(item['id']).zfill(3)=='004':
-   cards+=faa_card()
- if kind=='case-studies':cards+=nvidia_card(lang)
+  # Insert unnumbered Editor's Special Editions after each four numbered cases.
+  if kind=='case-studies':
+   case_id=str(item['id']).zfill(3)
+   if case_id=='004':cards+=faa_card()
+   elif case_id=='008':cards+=nvidia_card(lang)
  return '<div class="cabinet" data-collection="'+kind+'" data-page-size="'+str(COLLECTIONS[kind]['page_size'])+'"><div class="cabinet-top"><strong>'+escape(T(name,lang))+' / '+str(len(items)+(2 if kind=='case-studies' else 0))+'</strong>'+ (controls(lang) if shelf else '')+'</div><div class="'+('shelf' if shelf else 'catalog-grid')+'">'+cards+'</div>'+('<p class="cabinet-hint">'+escape(T('Scroll to browse the complete collection',lang))+'</p>' if shelf else '')+'</div>'
 def collection(kind,lang,home=False):
  title='Books File Cabinet' if kind=='books' else 'Case Study File Cabinet'

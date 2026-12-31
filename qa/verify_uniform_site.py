@@ -62,6 +62,13 @@ for lang in langs:
   content=(root/prefix/(route+'index.html')).read_text(encoding='utf8')
   assert content.count('href="https://payhip.com/b/K9hyW"')==3,(lang,route)
   assert '/crsis47-public-site/uniform/case009.webp' in content,(lang,route)
+  # 4 numbered regular cases, then an unnumbered special edition; 009 is last.
+  sequence=['https://payhip.com/b/V1Rc2','https://payhip.com/b/hq10s',
+            'https://payhip.com/b/AnwVg','https://payhip.com/b/8FWvs',
+            'https://payhip.com/b/Ctcid','https://payhip.com/b/eRifm',
+            'https://payhip.com/b/1ksZg','https://payhip.com/b/K9hyW']
+  positions=[content.index(url) for url in sequence]
+  assert positions==sorted(positions),(lang,route,'editorial order')
   for field in ['source_url','license_url']:assert case009['photo_credit'][field] in content,(lang,route,field)
  detail=(root/prefix/'case-studies/009-when-the-cloud-goes-dark/index.html').read_text(encoding='utf8')
  assert 'https://payhip.com/b/K9hyW' in detail
