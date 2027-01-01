@@ -88,12 +88,14 @@ def price_label(c):return chr(36)+format(float(c['price_usd']),'g')
 def case_photo_credit(c,lang):
  credit=c.get('photo_credit')
  if not credit:return ''
+ if credit.get('license_label'):
+  return ('<small class="case-photo-credit"><span>'+escape(T('Photo credit',lang))+': <a href="'+escape(credit['source_url'],quote=True)+'">'+escape(credit['author'])+' · Wikimedia Commons</a> · <a href="'+escape(credit['license_url'],quote=True)+'">'+escape(T(credit['license_label'],lang))+'</a></span><span>'+escape(T(credit['caption'],lang))+'</span></small>')
  return ('<small class="case-photo-credit"><span>'+escape(T('Photo credit',lang))+': <a href="'+escape(credit['source_url'],quote=True)+'">'+escape(credit['author'])+' · Wikimedia Commons · '+str(credit['year'])+'</a> · <a href="'+escape(credit['license_url'],quote=True)+'">CC BY 4.0</a></span><span>'+escape(T('Number overlay added; illustrative, not the outage location.',lang))+'</span><span>'+escape(T('Independent publication; not affiliated with, authorized, sponsored, or approved by Microsoft.',lang))+'</span></small>')
 def casecard(c,lang):
  route='case-studies/'+c['slug']+'/'
  product_link=c['purchase_url'] if c.get('direct_purchase') and c['purchase_url'] else loc(lang,route)
  link_label='View professional edition on Payhip' if c.get('direct_purchase') and c['purchase_url'] else 'Read case details'
- frame_class='case-cover-frame case008-thumbnail' if c['id']=='008' else ('case-cover-frame case009-thumbnail' if c['id']=='009' else 'case-cover-frame')
+ frame_class='case-cover-frame case008-thumbnail' if c['id']=='008' else ('case-cover-frame case009-thumbnail' if c['id']=='009' else ('case-cover-frame case011-thumbnail' if c['id']=='011' else 'case-cover-frame'))
  number_badge='<span class="case-number-tab" aria-hidden="true">008</span>' if c['id']=='008' else ''
  cover='<div class="'+frame_class+'"><a href="'+escape(product_link,quote=True)+'" aria-label="'+escape(T(link_label,lang))+'"><img class="case-cover" src="'+asset(c['cover'])+'" alt="'+escape(T(c['title'],lang))+'" loading="lazy">'+number_badge+'</a></div>' if c['cover'] else '<div class="case-cover-frame case-cover-pending"><span>CASE '+c['id']+'</span><strong>'+escape(T(c['title'],lang))+'</strong><small>'+escape(T('Cover awaiting approval',lang))+'</small></div>'
  if c['purchase_url']:action='<a href="'+c['purchase_url']+'">'+escape(T('View professional edition',lang))+' — '+price_label(c)+'</a>'
@@ -262,7 +264,8 @@ def main():
  assert hashlib.sha256((U/'case008.webp').read_bytes()).hexdigest()=='bd2220bc07a921829f512182fd3003dfb5bbb36ed1658b9aa6fbba247fc11610','Case 008 approved cover rendition checksum mismatch'
  # Verify the authorized CS009 4:3 web rendition (number overlay is baked into approved artwork).
  assert hashlib.sha256((U/'case009.webp').read_bytes()).hexdigest()=='6ffc2f53ce4d9ac3d85b7e00ddb128fbe9a508772fecd18b97651d739186a2c9','Case 009 approved cover rendition checksum mismatch'
- for name in ['site.css','site.js','faa-premium-cover.png','case005.jpg','case006.webp','case007.webp','case008.webp','case009.webp']:
+ assert hashlib.sha256((U/'case011.webp').read_bytes()).hexdigest()=='8d5096611fb7c7f5c14f5ba284e50576760a779a53b98af65dd2d7cd9b8ee2be','Case 011 approved cover rendition checksum mismatch'
+ for name in ['site.css','site.js','faa-premium-cover.png','case005.jpg','case006.webp','case007.webp','case008.webp','case009.webp','case011.webp']:
   (public/name).write_bytes((U/name).read_bytes());output['uniform/'+name]=hashlib.sha256((public/name).read_bytes()).hexdigest()
  cover_path=public/NVIDIA_COVER
  cover_path.write_bytes((NVIDIA_CONFIG/'cover-web.png').read_bytes())

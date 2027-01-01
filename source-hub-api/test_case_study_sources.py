@@ -19,11 +19,14 @@ with tempfile.TemporaryDirectory() as tmp:
         shutil.copyfile(ROOT / p, dest)
     stub = "const records=["
     generated = publish.install_public_source_records(stub)
-    for case in ("001", "005", "006", "007", "008", "009"):
+    for case in ("001", "005", "006", "007", "008", "009", "011"):
         assert "Case Study " + case in generated, case
-    for sid in ("FUG-S01", "FUG-S02", "FUG-S03", *(f"CASE009-S{i:02}" for i in range(1, 29))):
+    for sid in ("FUG-S01", "FUG-S02", "FUG-S03", *(f"CASE009-S{i:02}" for i in range(1, 29)), *(f"CASE011-S{i:02}" for i in range(1, 57))):
         assert generated.count(sid) == 1, sid
     assert generated.count("https://doi.org/10.1109/PROC.1975.9939") == 1
+    for shared in ("https://docs.house.gov/meetings/IF/IF02/20240501/117242/HHRG-118-IF02-Wstate-WittyS-20240501-U5.pdf",
+                   "https://csrc.nist.gov/pubs/sp/800/207/final", "https://csrc.nist.gov/pubs/sp/800/61/r3/final"):
+        assert generated.count(shared) == 1, shared
     manifest = Path("source-hub-api/reviewed-case-study-sources.json")
     original = json.loads(manifest.read_text())
     manifest.write_text(json.dumps(original + [dict(original[0], source_id="PRIVATE-TEST", visibility="private")]))

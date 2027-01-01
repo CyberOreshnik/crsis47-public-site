@@ -660,5 +660,918 @@
     "visibility": "public",
     "publication_status": "approved",
     "status": "Supplementary scholarly work; not incident verification; NASA NTRS locator did not open in this source check; access remains unverified"
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S01",
+    "title": "True Attacks, Attack Attempts, or Benign Triggers? An Empirical Measurement of Network Alerts in a Security Operations Center",
+    "url": "https://www.usenix.org/system/files/usenixsecurity24-yang-limin.pdf",
+    "description": "Yang, L., Chen, Z., Wang, C., et al. “True Attacks, Attack Attempts, or Benign Triggers? An Empirical Measurement of Network Alerts in a Security Operations Center.” USENIX Security Symposium, 1525–1542, 2024.",
+    "publication_date": "2024",
+    "lenses": [
+      "People",
+      "Data",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Full text consulted through an automated summary of the document. One university center. Network alerts only. Benign triggers were labeled by two analysts, one of them an author. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S02",
+    "title": "UNC5537 Targets Snowflake Customer Instances for Data Theft and Extortion",
+    "url": "https://cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflake-data-theft-extortion",
+    "description": "Mandiant. “UNC5537 Targets Snowflake Customer Instances for Data Theft and Extortion.” 10 June 2024.",
+    "publication_date": "2024-06-10",
+    "lenses": [
+      "Governance",
+      "Data",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Full text consulted through an automated summary of the document. The investigating vendor's account. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S03",
+    "title": "Written testimony of Andrew Witty before the House Committee on Energy and Commerce, Subcommittee on Oversight and Investigations",
+    "url": "https://docs.house.gov/meetings/IF/IF02/20240501/117242/HHRG-118-IF02-Wstate-WittyS-20240501-U5.pdf",
+    "description": "Witty, A. Written testimony, U.S. House Committee on Energy and Commerce, Subcommittee on Oversight and Investigations. 1 May 2024. · Already indexed in CS006 under the same governmental URL.",
+    "publication_date": "2024-05-01",
+    "lenses": [
+      "Governance",
+      "Data",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Full text consulted through an automated summary of the document. The affected company's own account, given early in its investigation. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S04",
+    "title": "Justice Department Announces Coordinated, Nationwide Actions to Combat North Korean Remote Information Technology Workers' Illicit Revenue Generation Schemes",
+    "url": "https://www.justice.gov/opa/pr/justice-department-announces-coordinated-nationwide-actions-combat-north-korean-remote",
+    "description": "U.S. Department of Justice. “Justice Department Announces Coordinated, Nationwide Actions to Combat North Korean Remote Information Technology Workers' Illicit Revenue Generation Schemes.” 30 June 2025, updated 3 July 2025.",
+    "publication_date": "2025-06-30",
+    "lenses": [
+      "People",
+      "Governance",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Full text consulted through an automated summary of the document. Largely allegations. Defendants are presumed innocent unless proven guilty. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S05",
+    "title": "Van Buren v. United States, 593 U.S. 374 (2021)",
+    "url": "https://www.supremecourt.gov/opinions/20pdf/593us2r42_n7ip.pdf",
+    "description": "Van Buren v. United States, 593 U.S. 374 (2021).",
+    "publication_date": "2021",
+    "lenses": [
+      "Governance"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Full text consulted through an automated summary of the document. Decides one U.S. statute. Not a rule about institutional policy. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S06",
+    "title": "Coalfire Investigation Report",
+    "url": "https://www.iowacourts.gov/collections/445/files/919/embedDocument",
+    "description": "Faegre Baker Daniels LLP. Coalfire Investigation Report, for the Iowa Supreme Court. 9 October 2019.",
+    "publication_date": "2019-10-09",
+    "lenses": [
+      "People",
+      "Governance",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Full text consulted through an automated summary of the document. Commissioned by the Iowa Supreme Court, one of the bodies involved. No information was received from law enforcement or the county attorneys. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S07",
+    "title": "Report of the Programmatic Review of the Investigations and Threat Management Service",
+    "url": "https://www.commerce.gov/sites/default/files/2021-09/20210903-ITMS-Report.pdf",
+    "description": "U.S. Department of Commerce, Office of the General Counsel. Report of the Programmatic Review of the Investigations and Threat Management Service. 3 September 2021.",
+    "publication_date": "2021-09-03",
+    "lenses": [
+      "People",
+      "Governance"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Full text consulted through an automated summary of the document. The Department reviewed its own unit. Some classified material had not been examined. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S08",
+    "title": "Boosting intelligence analysts' judgment accuracy: What works, what fails?",
+    "url": "https://doi.org/10.1017/s1930297500006628",
+    "description": "Mandel, D. R., Karvetski, C. W., and Dhami, M. K. “Boosting intelligence analysts' judgment accuracy: What works, what fails?” Judgment and Decision Making, 13(6), 607–621, 2018.",
+    "publication_date": "2018",
+    "lenses": [
+      "People",
+      "Data"
+    ],
+    "type": "Journal article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Full text consulted through an automated summary of the document, first 100,000 characters. Fifty British intelligence analysts, one task. The limitations section was not reached. Same experiment as the next reference by Dhami and colleagues. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S09",
+    "title": "Coherence of Probability Judgments from Uncertain Evidence: Does ACH Help?",
+    "url": "https://doi.org/10.1017/s1930297500008159",
+    "description": "Karvetski, C. W., and Mandel, D. R. “Coherence of Probability Judgments from Uncertain Evidence: Does ACH Help?” Judgment and Decision Making, 15(6), 939–958, 2020.",
+    "publication_date": "2020",
+    "lenses": [
+      "People",
+      "Data"
+    ],
+    "type": "Journal article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Full text consulted through an automated summary of the document. Members of the public, not analysts. Coherence was measured, not accuracy. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S10",
+    "title": "MITRE ATT&CK Enterprise knowledge base, version 20.2",
+    "url": "https://attack.mitre.org/",
+    "description": "MITRE. ATT&CK Enterprise knowledge base, version 20.2, December 2026. Techniques T1078, T1199, T1621.",
+    "publication_date": "2026-12",
+    "lenses": [
+      "Data",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Technique entries read in the official data release. A catalog of observed techniques. It does not measure how often they occur. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S11",
+    "title": "Identifying and Mitigating Living Off the Land Techniques",
+    "url": "https://www.ic3.gov/CSA/2024/240207-2.pdf",
+    "description": "Cybersecurity and Infrastructure Security Agency, National Security Agency, Federal Bureau of Investigation and partners. “Identifying and Mitigating Living Off the Land Techniques.” Joint guidance, February 2024.",
+    "publication_date": "2024-02",
+    "lenses": [
+      "Governance",
+      "Data",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Full text consulted through an automated summary of the document, first 100,000 characters. Guidance, not measurement. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S12",
+    "title": "How to Break Access Control in a Controlled Manner",
+    "url": "https://doi.org/10.1109/cbms.2006.95",
+    "description": "Ferreira, A., et al. “How to Break Access Control in a Controlled Manner.” IEEE Symposium on Computer-Based Medical Systems, 2006.",
+    "publication_date": "2006",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Abstract only. Not read in full. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S13",
+    "title": "Real life challenges in access-control management",
+    "url": "https://doi.org/10.1145/1518701.1518838",
+    "description": "Bauer, L., Cranor, L. F., Reeder, R. W., Reiter, M. K., and Vaniea, K. “Real life challenges in access-control management.” CHI Conference on Human Factors in Computing Systems, 2009.",
+    "publication_date": "2009",
+    "lenses": [
+      "People",
+      "Governance",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Partly read: extracts from the paper's text supplied by a research index, and the abstract. Thirteen interviews. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S14",
+    "title": "Role-based access control models",
+    "url": "https://doi.org/10.1109/2.485845",
+    "description": "Sandhu, R. S., Coyne, E. J., Feinstein, H. L., and Youman, C. E. “Role-based access control models.” Computer, 1996.",
+    "publication_date": "1996",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ],
+    "type": "Journal article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Abstract only. Not read in full. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S15",
+    "title": "Guide to Attribute Based Access Control (ABAC) Definition and Considerations (NIST SP 800-162)",
+    "url": "https://doi.org/10.6028/NIST.SP.800-162",
+    "description": "Hu, V. C., et al. Guide to Attribute Based Access Control (ABAC) Definition and Considerations. NIST SP 800-162, 2014.",
+    "publication_date": "2014",
+    "lenses": [
+      "Governance",
+      "Data",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Abstract and definition only. Not read in full. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S16",
+    "title": "The UCON-ABC usage control model",
+    "url": "https://doi.org/10.1145/984334.984339",
+    "description": "Park, J., and Sandhu, R. “The UCON-ABC usage control model.” ACM Transactions on Information and System Security, 2004.",
+    "publication_date": "2004",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ],
+    "type": "Journal article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Abstract only. Not read in full. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S17",
+    "title": "The Confused Deputy",
+    "url": "https://doi.org/10.1145/54289.871709",
+    "description": "Hardy, N. “The Confused Deputy.” ACM SIGOPS Operating Systems Review, 1988.",
+    "publication_date": "1988",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ],
+    "type": "Journal article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Abstract only. Not read in full. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S18",
+    "title": "The base-rate fallacy and the difficulty of intrusion detection",
+    "url": "https://doi.org/10.1145/357830.357849",
+    "description": "Axelsson, S. “The base-rate fallacy and the difficulty of intrusion detection.” ACM Transactions on Information and System Security, 2000.",
+    "publication_date": "2000",
+    "lenses": [
+      "Data",
+      "Technology"
+    ],
+    "type": "Journal article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Abstract, with extracts from the 1999 conference version. An analytical argument, not a measurement. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S19",
+    "title": "Hacking the Human: The Prevalence Paradox in Cybersecurity",
+    "url": "https://doi.org/10.1177/0018720818780472",
+    "description": "Sawyer, B. D., and Hancock, P. A. “Hacking the Human: The Prevalence Paradox in Cybersecurity.” Human Factors, 60(5), 597–609, 2018.",
+    "publication_date": "2018",
+    "lenses": [
+      "People",
+      "Data"
+    ],
+    "type": "Journal article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Abstract only. Not read in full. A simulated email task. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S20",
+    "title": "Confirmation Bias: A Ubiquitous Phenomenon in Many Guises",
+    "url": "https://doi.org/10.1037/1089-2680.2.2.175",
+    "description": "Nickerson, R. S. “Confirmation Bias: A Ubiquitous Phenomenon in Many Guises.” Review of General Psychology, 1998.",
+    "publication_date": "1998",
+    "lenses": [
+      "People",
+      "Data"
+    ],
+    "type": "Journal article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Abstract only. Not read in full. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S21",
+    "title": "Complacency and Bias in Human Use of Automation: An Attentional Integration",
+    "url": "https://doi.org/10.1177/0018720810376055",
+    "description": "Parasuraman, R., and Manzey, D. H. “Complacency and Bias in Human Use of Automation: An Attentional Integration.” Human Factors, 52(3), 381–410, 2010.",
+    "publication_date": "2010",
+    "lenses": [
+      "People",
+      "Technology"
+    ],
+    "type": "Journal article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Partly read: extracts from the paper's text supplied by a research index, and the abstract. A review. Not specific to security. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S22",
+    "title": "Contextual information renders experts vulnerable to making erroneous identifications",
+    "url": "https://doi.org/10.1016/j.forsciint.2005.10.017",
+    "description": "Dror, I. E., Charlton, D., and Péron, A. E. “Contextual information renders experts vulnerable to making erroneous identifications.” Forensic Science International, 2006.",
+    "publication_date": "2006",
+    "lenses": [
+      "People",
+      "Data"
+    ],
+    "type": "Journal article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Abstract only. Not read in full. A small number of experts. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S23",
+    "title": "A Hierarchy of Expert Performance (HEP) Applied to Digital Forensics: Reliability and Biasability in Digital Forensics Decision Making",
+    "url": "https://doi.org/10.1016/j.fsidi.2021.301175",
+    "description": "Sunde, N., and Dror, I. E. “A Hierarchy of Expert Performance (HEP) Applied to Digital Forensics: Reliability and Biasability in Digital Forensics Decision Making.” Forensic Science International: Digital Investigation, 37, 301175, 2021.",
+    "publication_date": "2021",
+    "lenses": [
+      "People",
+      "Data"
+    ],
+    "type": "Journal article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Full text consulted through an automated summary of the document. 53 volunteers, 44 of them in Norway. Context affected the number of traces reported, not interpretations or conclusions. Small groups. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S24",
+    "title": "Investigators Are Human Too: Outcome Bias and Perceptions of Individual Culpability in Patient Safety Incident Investigations",
+    "url": "https://doi.org/10.1136/bmjqs-2024-017926",
+    "description": "Lea, W., Budworth, L., O'Hara, J., Vincent, C., and Lawton, R. “Investigators Are Human Too: Outcome Bias and Perceptions of Individual Culpability in Patient Safety Incident Investigations.” BMJ Quality & Safety, 35(3), 159–168, 2025.",
+    "publication_date": "2025",
+    "lenses": [
+      "People",
+      "Governance"
+    ],
+    "type": "Journal article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Read in the original, from PubMed Central. Online survey recruited through social media. Health care, not security. Some effects small or not significant. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S25",
+    "title": "The ‘analysis of competing hypotheses’ in intelligence analysis",
+    "url": "https://doi.org/10.1002/acp.3550",
+    "description": "Dhami, M. K., Belton, I. K., and Mandel, D. R. “The ‘analysis of competing hypotheses’ in intelligence analysis.” Applied Cognitive Psychology, 33(6), 1080–1090, 2019.",
+    "publication_date": "2019",
+    "lenses": [
+      "People",
+      "Data"
+    ],
+    "type": "Journal article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Partly read: extracts from the paper's text supplied by a research index, and the abstract. Same fifty analysts as Mandel and colleagues, 2018. Little average experience; one organization. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S26",
+    "title": "A Posteriori Compliance Control",
+    "url": "https://doi.org/10.1145/1266840.1266843",
+    "description": "Etalle, S., and Winsborough, W. H. “A Posteriori Compliance Control.” ACM Symposium on Access Control Models and Technologies, 11–20, 2007.",
+    "publication_date": "2007",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Abstract only. Not read in full. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S27",
+    "title": "Explanation-Based Auditing",
+    "url": "https://doi.org/10.14778/2047485.2047486",
+    "description": "Fabbri, D., and LeFevre, K. “Explanation-Based Auditing.” Proceedings of the VLDB Endowment, 5(1), 1–12, 2011.",
+    "publication_date": "2011",
+    "lenses": [
+      "Governance",
+      "Data",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Full text consulted through an automated summary of the document. One week of data from one health system. Measures explained accesses. It does not say that explained accesses were proper. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S28",
+    "title": "Organizational Context for the Enterprise Security Brain",
+    "url": "https://arxiv.org/pdf/2610.12540",
+    "description": "Yavin, E., et al. “Organizational Context for the Enterprise Security Brain.” arXiv:2610.12540, 2026.",
+    "publication_date": "2026",
+    "lenses": [
+      "Governance",
+      "Data",
+      "Technology"
+    ],
+    "type": "Preprint",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Full text consulted through an automated summary of the document. Preprint, not peer reviewed. Written by employees of a security company about its own approach. One environment. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S29",
+    "title": "The Specificity Floor: Dual-Use Detection Is an Information Problem, Not a Model Problem",
+    "url": "https://doi.org/10.5281/zenodo.22085370",
+    "description": "Reinert, J. “The Specificity Floor: Dual-Use Detection Is an Information Problem, Not a Model Problem.” Zenodo, 2026.",
+    "publication_date": "2026",
+    "lenses": [
+      "Data",
+      "Technology"
+    ],
+    "type": "Preprint",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Abstract only. Preprint, not peer reviewed. Not read in full. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S30",
+    "title": "Checked Is Not Authorized: When Access Control Is Sold as Action Authorization",
+    "url": "https://doi.org/10.5281/zenodo.24266189",
+    "description": "Meyman, E. “Checked Is Not Authorized: When Access Control Is Sold as Action Authorization.” Zenodo, 16 November 2026.",
+    "publication_date": "2026-11-16",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Abstract only. Commentary by the author of a related product standard. Not peer reviewed. Not read in full. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S31",
+    "title": "Internet Security Glossary, Version 2 (RFC 4949)",
+    "url": "https://www.rfc-editor.org/rfc/rfc4949",
+    "description": "Shirey, R. Internet Security Glossary, Version 2. RFC 4949, August 2007.",
+    "publication_date": "2007-08",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Cited definitions read in the original. Informational document. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S32",
+    "title": "Digital Identity Guidelines (NIST SP 800-63-4)",
+    "url": "https://doi.org/10.6028/NIST.SP.800-63-4",
+    "description": "National Institute of Standards and Technology. Digital Identity Guidelines. SP 800-63-4.",
+    "publication_date": null,
+    "lenses": [
+      "Governance",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Relevant passages read in the official source. Written for online services and U.S. federal use. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S33",
+    "title": "Review of the Summer 2023 Microsoft Exchange Online Intrusion",
+    "url": "https://www.cisa.gov/sites/default/files/2024-04/CSRB_Review_of_the_Summer_2023_MEO_Intrusion_Final_508c.pdf",
+    "description": "Cyber Safety Review Board. Review of the Summer 2023 Microsoft Exchange Online Intrusion. 20 March 2024.",
+    "publication_date": "2024-03-20",
+    "lenses": [
+      "Governance",
+      "Data",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Full text consulted through an automated summary of the document, first 100,000 characters. A government review board. Its remaining pages were not read. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S34",
+    "title": "The OAuth 2.0 Authorization Framework (RFC 6749)",
+    "url": "https://www.rfc-editor.org/rfc/rfc6749",
+    "description": "Hardt, D., ed. The OAuth 2.0 Authorization Framework. RFC 6749, October 2012.",
+    "publication_date": "2012-10",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Section 1.4 read in the original. Later documents update parts of this standard. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S35",
+    "title": "OAuth 2.0 Token Exchange (RFC 8693)",
+    "url": "https://www.rfc-editor.org/rfc/rfc8693",
+    "description": "Jones, M., Nadalin, A., Campbell, B., ed., Bradley, J., and Mortimore, C. OAuth 2.0 Token Exchange. RFC 8693, January 2020.",
+    "publication_date": "2020-01",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Section 1.1 read in the original. None noted for this use. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S36",
+    "title": "Security and Privacy Controls for Information Systems and Organizations (NIST SP 800-53 Rev. 5, Release 5.2.0)",
+    "url": "https://doi.org/10.6028/NIST.SP.800-53r5",
+    "description": "National Institute of Standards and Technology. Security and Privacy Controls for Information Systems and Organizations. SP 800-53 Revision 5, Release 5.2.0.",
+    "publication_date": null,
+    "lenses": [
+      "Governance",
+      "Data",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Text of the cited controls read in the official catalog. Controls must be tailored. Citing one here is not a compliance claim. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S37",
+    "title": "Zero Trust Architecture (NIST SP 800-207)",
+    "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+    "description": "Rose, S., Borchert, O., Mitchell, S., and Connelly, S. Zero Trust Architecture. NIST SP 800-207, August 2020. · Cited DOI: https://doi.org/10.6028/NIST.SP.800-207 · CS011 DOI alternate retained; reused the existing CS001 NIST publisher canonical URL.",
+    "publication_date": "2020-08",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Front matter, with the tenets confirmed through published summaries. Not read in full. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S38",
+    "title": "OAuth 2.0 Token Revocation (RFC 7009)",
+    "url": "https://www.rfc-editor.org/rfc/rfc7009",
+    "description": "Lodderstedt, T., ed., Dronia, S., and Scurtescu, M. OAuth 2.0 Token Revocation. RFC 7009, August 2013.",
+    "publication_date": "2013-08",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Section 3 read in the original. None noted for this use. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S39",
+    "title": "OAuth 2.0 Token Introspection (RFC 7662)",
+    "url": "https://www.rfc-editor.org/rfc/rfc7662",
+    "description": "Richer, J., ed. OAuth 2.0 Token Introspection. RFC 7662, October 2015.",
+    "publication_date": "2015-10",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Section 2.2 read in the original. None noted for this use. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S40",
+    "title": "OpenID Continuous Access Evaluation Profile 1.0 and Shared Signals Framework 1.0",
+    "url": "https://openid.net/specs/openid-caep-1_0.html",
+    "description": "OpenID Foundation. OpenID Continuous Access Evaluation Profile 1.0 and Shared Signals Framework 1.0. Final specifications, September 2025.",
+    "publication_date": "2025-09",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Excerpts and the Foundation's announcement. Not read in full. Adoption was not examined. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S41",
+    "title": "Iowa Prosecutors Drop Charges Against Men Hired to Test Their Security",
+    "url": "https://krebsonsecurity.com/2020/01/iowa-prosecutors-drop-charges-against-men-hired-to-test-their-security/",
+    "description": "Krebs, B. “Iowa Prosecutors Drop Charges Against Men Hired to Test Their Security.” Krebs on Security, January 2020.",
+    "publication_date": "2020-01",
+    "lenses": [
+      "People",
+      "Governance"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Full text consulted through an automated summary of the document. Press account. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S42",
+    "title": "Statement of plaintiffs’ counsel on settlement in DeMercurio and Wynn v. Dallas County and Chad Leonard",
+    "url": "https://thecivilrightslawyer.com/wp-content/uploads/2026/02/Marty-Diaz-Settlement-Statement-on-DW.pdf",
+    "description": "Statement of the plaintiffs' counsel on settlement in DeMercurio and Wynn v. Dallas County and Chad Leonard. 2026.",
+    "publication_date": "2026",
+    "lenses": [
+      "People",
+      "Governance"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Excerpt only. A party's statement. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S43",
+    "title": "Ars Technica report as quoted by Slashdot (29 January 2026)",
+    "url": "https://tech.slashdot.org/story/26/01/29/2147207",
+    "description": "Goodin, D., Ars Technica, January 2026, as quoted by Slashdot, 29 January 2026.",
+    "publication_date": "2026-01-29",
+    "lenses": [
+      "People",
+      "Governance"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Excerpt, through a republication. The original article was not opened. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S44",
+    "title": "Sherry Chen v. United States",
+    "url": "https://www.aclu.org/cases/sherry-chen-v-united-states",
+    "description": "American Civil Liberties Union. “Sherry Chen v. United States.” Case page.",
+    "publication_date": null,
+    "lenses": [
+      "People",
+      "Governance"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Full text consulted through an automated summary of the document. Published by the plaintiff's counsel. The settlement value is their estimate. An earlier press release gave a lower figure. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S45",
+    "title": "Committee Investigation Report: Abuse and Misconduct at the Commerce Department",
+    "url": "https://www.commerce.senate.gov/services/files/3893917C-A6CE-4D6C-AA9D-781401322BF3",
+    "description": "U.S. Senate Committee on Commerce, Science, and Transportation, minority staff. Committee Investigation Report: Abuse and Misconduct at the Commerce Department. July 2021.",
+    "publication_date": "2021-07",
+    "lenses": [
+      "People",
+      "Governance"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Full text consulted through an automated summary of the document, first 100,000 characters. Minority staff of one committee. Relies heavily on anonymous whistleblowers. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S46",
+    "title": "U.S. Department of Commerce Accepts Findings and Recommendations from Investigations and Threat Management Service Review",
+    "url": "https://www.commerce.gov/node/3668",
+    "description": "U.S. Department of Commerce. “U.S. Department of Commerce Accepts Findings and Recommendations from Investigations and Threat Management Service Review.” September 2021.",
+    "publication_date": "2021-09",
+    "lenses": [
+      "People",
+      "Governance"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Excerpt only. The Department's announcement. It records a decision to eliminate the unit, not its completion. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S47",
+    "title": "The Impact of Electronic Monitoring on Employees' Job Satisfaction, Stress, Performance, and Counterproductive Work Behavior: A Meta-Analysis",
+    "url": "https://doi.org/10.1016/j.chbr.2022.100227",
+    "description": "Siegel, R., König, C. J., and Lazar, V. “The Impact of Electronic Monitoring on Employees' Job Satisfaction, Stress, Performance, and Counterproductive Work Behavior: A Meta-Analysis.” Computers in Human Behavior Reports, 8, 100227, 2022.",
+    "publication_date": "2022",
+    "lenses": [
+      "People",
+      "Data"
+    ],
+    "type": "Journal article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Full text consulted through an automated summary of the document, first 100,000 characters. Associations of about 0.09 to 0.11, with intervals close to zero. Not cause. Mostly performance monitoring; no sample is described as security monitoring. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S48",
+    "title": "99% False Positives: A Qualitative Study of SOC Analysts' Perspectives on Security Alarms",
+    "url": "https://www.usenix.org/system/files/sec22-alahmadi.pdf",
+    "description": "Alahmadi, B. A., Axon, L., and Martinovic, I. “99% False Positives: A Qualitative Study of SOC Analysts' Perspectives on Security Alarms.” USENIX Security Symposium, 2022.",
+    "publication_date": "2022",
+    "lenses": [
+      "People",
+      "Data",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Full text consulted through an automated summary of the document. 20 survey responses and 21 interviews. The authors do not claim that it generalizes. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S49",
+    "title": "Benign User Activities That Trigger False Positives in Intrusion Detection Systems: An Expert Survey",
+    "url": "https://doi.org/10.1007/978-3-032-00633-2_2",
+    "description": "Landauer, M., Skopik, F., Wurzenberger, M., Sommestad, T., and Karlzén, H. “Benign User Activities That Trigger False Positives in Intrusion Detection Systems: An Expert Survey.” ARES 2025 Workshops, Lecture Notes in Computer Science, 25–43, 2025.",
+    "publication_date": "2025",
+    "lenses": [
+      "People",
+      "Data",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Abstract only. Not read in full. Expert opinion. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S50",
+    "title": "Incident Response Recommendations and Considerations for Cybersecurity Risk Management (NIST SP 800-61 Rev. 3)",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
+    "description": "Nelson, A., Rekhi, S., Souppaya, M., and Scarfone, K. Incident Response Recommendations and Considerations for Cybersecurity Risk Management. NIST SP 800-61 Revision 3, April 2025. · Cited DOI: https://doi.org/10.6028/NIST.SP.800-61r3 · CS011 DOI alternate retained; reused the existing CS001 NIST publisher canonical URL.",
+    "publication_date": "2025-04",
+    "lenses": [
+      "People",
+      "Governance",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Full text consulted through an automated summary of the document, first 100,000 characters. Guidance, not measurement. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S51",
+    "title": "Outside the Closed World: On Using Machine Learning for Network Intrusion Detection",
+    "url": "https://doi.org/10.1109/sp.2010.25",
+    "description": "Sommer, R., and Paxson, V. “Outside the Closed World: On Using Machine Learning for Network Intrusion Detection.” IEEE Symposium on Security and Privacy, 2010.",
+    "publication_date": "2010",
+    "lenses": [
+      "Data",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Partly read: extracts from the paper's text supplied by a research index, and the abstract. An argument from experience, not a measurement. Published in 2010; practice has changed since. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S52",
+    "title": "JSON Web Token (JWT) (RFC 7519)",
+    "url": "https://www.rfc-editor.org/rfc/rfc7519",
+    "description": "Jones, M., Bradley, J., and Sakimura, N. JSON Web Token (JWT). RFC 7519, May 2015.",
+    "publication_date": "2015-05",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Section 4.1.5 read in the original. None noted for this use. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S53",
+    "title": "A Study of Access Control Requirements for Healthcare Systems Based on Audit Trails from Access Logs",
+    "url": "https://doi.org/10.1109/acsac.2006.8",
+    "description": "Røstad, L., and Edsberg, O. “A Study of Access Control Requirements for Healthcare Systems Based on Audit Trails from Access Logs.” Annual Computer Security Applications Conference, 175–186, 2006.",
+    "publication_date": "2006",
+    "lenses": [
+      "Governance",
+      "Data",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Read in full in the original. One region, one records system, one month (March 2006). Counts include uses the system triggered by itself, about 17% of uses. The authors did not reach a firm set of requirements. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S54",
+    "title": "Access Control for Electronic Health Records: A Delphi Study of Current Challenges and Highlighting of Potential Improvements",
+    "url": "https://ep.liu.se/ecp/102/006/ecp14102006.pdf",
+    "description": "Hystad, R., and Fensli, R. “Access Control for Electronic Health Records: A Delphi Study of Current Challenges and Highlighting of Potential Improvements.” Scandinavian Conference on Health Informatics, Linköping Electronic Conference Proceedings 102, 37–44, 2014.",
+    "publication_date": "2014",
+    "lenses": [
+      "People",
+      "Governance",
+      "Data",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Full text consulted through an automated summary of the document. One hospital enterprise, two months in 2013. The paper gives the total as 33,577 in one place and 33,397 in another. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S55",
+    "title": "Linear Sequential Unmasking–Expanded (LSU-E): A General Approach for Improving Decision Making as Well as Minimizing Noise and Bias",
+    "url": "https://doi.org/10.1016/j.fsisyn.2021.100161",
+    "description": "Dror, I. E., and Kukucka, J. “Linear Sequential Unmasking–Expanded (LSU-E): A General Approach for Improving Decision Making as Well as Minimizing Noise and Bias.” Forensic Science International: Synergy, 3, 100161, 2021.",
+    "publication_date": "2021",
+    "lenses": [
+      "People",
+      "Data"
+    ],
+    "type": "Journal article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Read in the original, from PubMed Central. A proposal by its authors, published as an editorial. Not a test of the method. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "011",
+    "source_id": "CASE011-S56",
+    "title": "A Human Capital Model for Mitigating Security Analyst Burnout",
+    "url": "https://www.usenix.org/system/files/conference/soups2015/soups15-paper-sundaramurthy.pdf",
+    "description": "Sundaramurthy, S. C., et al. “A Human Capital Model for Mitigating Security Analyst Burnout.” Symposium on Usable Privacy and Security, 2015.",
+    "publication_date": "2015",
+    "lenses": [
+      "People",
+      "Governance"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS011 v1.4: Abstract only. Not read in full. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
   }
 ]

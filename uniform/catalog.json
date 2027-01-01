@@ -2119,7 +2119,13 @@
       "price_usd": 5,
       "available": true,
       "direct_purchase": true,
-      "keywords": ["Microsoft 365", "cloud outage", "cascading failure", "incident response", "recovery assurance"],
+      "keywords": [
+        "Microsoft 365",
+        "cloud outage",
+        "cascading failure",
+        "incident response",
+        "recovery assurance"
+      ],
       "photo_credit": {
         "author": "Tedder",
         "year": 2025,
@@ -2127,6 +2133,36 @@
         "license_url": "https://creativecommons.org/licenses/by/4.0/",
         "source_sha256": "baf202c4026419dbc24efbb710de792d307e9dec59491278d12e2972748ba313",
         "approved_tile_sha256": "38ec8601674f7c5507fc77c5f4d8a1526e4b5d416599ffe951d891da503294bc"
+      }
+    },
+    {
+      "id": "011",
+      "slug": "011-the-authorization-divide",
+      "title": "The Authorization Divide",
+      "description": "Distinguish suspicious but legitimate activity from malicious intent through evidence, authority, purpose and proportionate response.",
+      "cover": "uniform/case011.webp",
+      "status": "Professional edition",
+      "purchase_url": "https://payhip.com/b/xJnF0",
+      "price_usd": 5,
+      "available": true,
+      "direct_purchase": true,
+      "keywords": [
+        "authorization",
+        "authority",
+        "insider threat",
+        "suspicious activity",
+        "evidence",
+        "decision-making",
+        "cybersecurity governance"
+      ],
+      "photo_credit": {
+        "author": "Calvin Beale / USDA",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dallas_County_Courthouse,_Adel,_Iowa.jpg",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "license_label": "Public domain (U.S.)",
+        "caption": "Number overlay added; historical illustration of the courthouse, not the 2019 events.",
+        "source_sha256": "9584c43a38acf15e8a51d2ba1055200a545d8986fd98b674547d61c7cbc27a44",
+        "approved_tile_sha256": "894073b00b2f748f6aec79c7d075de1a5f2f74649bd9cf07ae5e1a0c92e919a3"
       }
     }
   ]

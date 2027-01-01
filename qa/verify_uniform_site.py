@@ -62,17 +62,32 @@ for lang in langs:
   content=(root/prefix/(route+'index.html')).read_text(encoding='utf8')
   assert content.count('href="https://payhip.com/b/K9hyW"')==3,(lang,route)
   assert '/crsis47-public-site/uniform/case009.webp' in content,(lang,route)
-  # 4 numbered regular cases, then an unnumbered special edition; 009 is last.
+  # 4 numbered regular cases, then an unnumbered special edition; 009 and 011 follow.
   sequence=['https://payhip.com/b/V1Rc2','https://payhip.com/b/hq10s',
             'https://payhip.com/b/AnwVg','https://payhip.com/b/8FWvs',
             'https://payhip.com/b/Ctcid','https://payhip.com/b/eRifm',
-            'https://payhip.com/b/1ksZg','https://payhip.com/b/K9hyW']
+            'https://payhip.com/b/1ksZg','https://payhip.com/b/K9hyW','https://payhip.com/b/xJnF0']
   positions=[content.index(url) for url in sequence]
   assert positions==sorted(positions),(lang,route,'editorial order')
   for field in ['source_url','license_url']:assert case009['photo_credit'][field] in content,(lang,route,field)
  detail=(root/prefix/'case-studies/009-when-the-cloud-goes-dark/index.html').read_text(encoding='utf8')
  assert 'https://payhip.com/b/K9hyW' in detail
  for field in ['source_url','license_url']:assert case009['photo_credit'][field] in detail,(lang,field)
+# CS011 is the next released numbered edition. Preserve the deferred 010 and special editions.
+case011=next(c for c in cat['cases'] if c['id']=='011')
+assert case011['purchase_url']=='https://payhip.com/b/xJnF0' and case011['price_usd']==5
+assert case011['direct_purchase'] and case011['cover']=='uniform/case011.webp'
+assert len([c for c in cat['cases'] if c['id']=='010'])==0
+for lang in langs:
+ prefix='' if lang=='en' else lang+'/'
+ for route in ['','case-studies/']:
+  content=(root/prefix/(route+'index.html')).read_text(encoding='utf8')
+  assert content.count('href="https://payhip.com/b/xJnF0"')==3,(lang,route)
+  assert '/crsis47-public-site/uniform/case011.webp' in content,(lang,route)
+  for field in ['source_url','license_url']:assert case011['photo_credit'][field] in content,(lang,route,field)
+ detail=(root/prefix/'case-studies/011-the-authorization-divide/index.html').read_text(encoding='utf8')
+ assert 'https://payhip.com/b/xJnF0' in detail and 'Calvin Beale / USDA' in detail
+ for field in ['source_url','license_url']:assert case011['photo_credit'][field] in detail,(lang,field)
 print('PASS: uniform hashes, fourteen locale interfaces, locked glossary terms, no old app template and future item routes')
 
 # Search must include the current catalog and public glossary in each selected locale.
