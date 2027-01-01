@@ -2136,6 +2136,35 @@
       }
     },
     {
+      "id": "010",
+      "slug": "010-the-identity-trap",
+      "title": "The Identity Trap",
+      "description": "Distinguish credential acceptance from actor identity, authority and intent; respond proportionately before decisions become irreversible.",
+      "cover": "uniform/case010.webp",
+      "status": "Professional edition",
+      "purchase_url": "https://payhip.com/b/58Fuo",
+      "price_usd": 5,
+      "available": true,
+      "direct_purchase": true,
+      "keywords": [
+        "identity",
+        "authentication",
+        "actor attribution",
+        "authorization",
+        "credentials",
+        "decision-making",
+        "cybersecurity governance"
+      ],
+      "photo_credit": {
+        "author": "Library of Congress",
+        "source_url": "https://commons.wikimedia.org/wiki/File:London._The_Law_Courts_LCCN2017659721.jpg",
+        "license_url": "https://www.loc.gov/pictures/item/2001696373/",
+        "license_label": "No known restrictions on publication",
+        "caption": "Royal Courts of Justice, London; historical photochrom, Library of Congress, LCCN 2017659721 (LC-DIG-ppmsca-52402). Number overlay added.",
+        "approved_tile_sha256": "cd5a6369b396b73a61c9875361cb8f903b476c012df281d2c0d574c2ed1ad52e"
+      }
+    },
+    {
       "id": "011",
       "slug": "011-the-authorization-divide",
       "title": "The Authorization Divide",

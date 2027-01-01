@@ -1573,5 +1573,691 @@
     "visibility": "public",
     "publication_status": "approved",
     "status": "Consultation reported in CS011 v1.4: Abstract only. Not read in full. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S01",
+    "title": "ATT&CK Enterprise knowledge base, version 20.2",
+    "url": "https://attack.mitre.org/",
+    "description": "CS010 v1.2.1 reference [1]. MITRE. ATT&CK Enterprise knowledge base, version 20.2, December 2026. Technique T1078, Valid Accounts, version 3.0.",
+    "publication_date": null,
+    "lenses": [
+      "Data",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Technique entry read in the official data release. Where in source: Entry T1078. Limit: A catalog of observed techniques. It does not measure how often they occur. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S02",
+    "title": "Internet Security Glossary, Version 2",
+    "url": "https://www.rfc-editor.org/rfc/rfc4949",
+    "description": "CS010 v1.2.1 reference [2]. Shirey, R. Internet Security Glossary, Version 2. RFC 4949, Internet Engineering Task Force, August 2007. · Cited URL: https://doi.org/10.17487/RFC4949 · Existing public citation reused (CASE011-S31).",
+    "publication_date": "2007-08",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Cited entries read in the original. Where in source: Entry “authentication”. Limit: A glossary published as information, not a standard. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S03",
+    "title": "Digital Identity Guidelines: Authentication and Authenticator Management",
+    "url": "https://doi.org/10.6028/NIST.SP.800-63B-4",
+    "description": "CS010 v1.2.1 reference [3]. Temoshok, D., Fenton, J. L., Choong, Y.-Y., et al. Digital Identity Guidelines: Authentication and Authenticator Management. NIST SP 800-63B-4, 2025.",
+    "publication_date": "2025-08",
+    "lenses": [
+      "Governance",
+      "Data",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Original: sections 4 and 5 read in full; other parts through an automated summary. Where in source: Introduction; sec. 2; sec. 3.2.5; sec. 4.1 and 4.1.2.1 (records and notice); sec. 4.6; secs. 5.1, 5.1.2, 5.2 and 5.3. Limit: Written for U.S. federal systems. Cited here as guidance and not as a compliance claim. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S04",
+    "title": "Authentication in Distributed Systems: Theory and Practice",
+    "url": "https://doi.org/10.1145/138873.138874",
+    "description": "CS010 v1.2.1 reference [4]. Lampson, B., Abadi, M., Burrows, M., and Wobber, E. “Authentication in Distributed Systems: Theory and Practice.” ACM Transactions on Computer Systems, 10(4), 265–310, 1992.",
+    "publication_date": "1992",
+    "lenses": [
+      "Data",
+      "Technology"
+    ],
+    "type": "Journal article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Original: cited passages read in the author's copy. Where in source: Pp. 5-6. Limit: Cited for its central idea and its stated limits. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S30",
+    "title": "OAuth 2.0 Token Exchange",
+    "url": "https://www.rfc-editor.org/rfc/rfc8693",
+    "description": "CS010 v1.2.1 reference [5]. Jones, M., Nadalin, A., Campbell, B., Bradley, J., and Mortimore, C. OAuth 2.0 Token Exchange. RFC 8693, Internet Engineering Task Force, January 2020. · Cited URL: https://doi.org/10.17487/RFC8693 · Existing public citation reused (CASE011-S35).",
+    "publication_date": "2020-01",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Original: cited passages read. Where in source: Secs. 1.1 and 4.1. Limit: Specifies one message format. Use in practice was not examined. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S31",
+    "title": "A Hierarchy of Expert Performance (HEP) Applied to Digital Forensics: Reliability and Biasability in Digital Forensics Decision Making",
+    "url": "https://doi.org/10.1016/j.fsidi.2021.301175",
+    "description": "CS010 v1.2.1 reference [6]. Sunde, N., and Dror, I. E. “A Hierarchy of Expert Performance (HEP) Applied to Digital Forensics: Reliability and Biasability in Digital Forensics Decision Making.” Forensic Science International: Digital Investigation, 37, 301175, 2021.",
+    "publication_date": "2021",
+    "lenses": [
+      "People",
+      "Data"
+    ],
+    "type": "Journal article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Original: cited passages read. Where in source: Method; Results; Limitations. Limit: Fifty-three volunteers, 44 of them in Norway. One evidence file and limited time. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S25",
+    "title": "Attributing Cyber Attacks",
+    "url": "https://doi.org/10.1080/01402390.2014.977382",
+    "description": "CS010 v1.2.1 reference [7]. Rid, T., and Buchanan, B. “Attributing Cyber Attacks.” Journal of Strategic Studies, 38(1–2), 4–37, 2015.",
+    "publication_date": "2015",
+    "lenses": [
+      "Governance",
+      "Data"
+    ],
+    "type": "Journal article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Abstract read in the original; full text not read. Where in source: Abstract. Limit: Used only for the view stated in the abstract. About attribution to states. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S05",
+    "title": "Data Breaches, Phishing, or Malware? Understanding the Risks of Stolen Credentials",
+    "url": "https://doi.org/10.1145/3133956.3134067",
+    "description": "CS010 v1.2.1 reference [8]. Thomas, K., Li, F., Zand, A., et al. “Data Breaches, Phishing, or Malware? Understanding the Risks of Stolen Credentials.” ACM Conference on Computer and Communications Security, 1421–1434, 2017.",
+    "publication_date": "2017",
+    "lenses": [
+      "People",
+      "Data",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Original: cited passages read. Where in source: P. 1421; sec. 5.1 and Table 9, p. 1429. Limit: One provider, March 2016 to March 2017. Several authors worked for that provider. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S06",
+    "title": "Handcrafted Fraud and Extortion: Manual Account Hijacking in the Wild",
+    "url": "https://doi.org/10.1145/2663716.2663749",
+    "description": "CS010 v1.2.1 reference [9]. Bursztein, E., Benko, B., Margolis, D., et al. “Handcrafted Fraud and Extortion: Manual Account Hijacking in the Wild.” ACM Internet Measurement Conference, 347–358, 2014.",
+    "publication_date": "2014",
+    "lenses": [
+      "People",
+      "Data",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Original: cited passages read. Where in source: Secs. 2 and 3, third page of the open copy. Limit: One provider, more than ten years ago. Counts detected cases, and leaves out hijackers who knew the victim. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S32",
+    "title": "Prevalence of Sharing Access Credentials in Electronic Medical Records",
+    "url": "https://doi.org/10.4258/hir.2017.23.3.176",
+    "description": "CS010 v1.2.1 reference [10]. Hassidim, A., Korach, T., Shreberk-Hassidim, R., et al. “Prevalence of Sharing Access Credentials in Electronic Medical Records.” Healthcare Informatics Research, 23(3), 176–182, 2017.",
+    "publication_date": "2017",
+    "lenses": [
+      "People",
+      "Governance",
+      "Technology"
+    ],
+    "type": "Journal article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Original: cited passages read. Where in source: Results; Discussion. Limit: Online survey in Hebrew. Respondents chose to take part. Self-reported. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S07",
+    "title": "What Happens After You Are Pwnd: Understanding the Use of Leaked Webmail Credentials in the Wild",
+    "url": "https://doi.org/10.1145/2987443.2987475",
+    "description": "CS010 v1.2.1 reference [11]. Onaolapo, J., Mariconti, E., and Stringhini, G. “What Happens After You Are Pwnd: Understanding the Use of Leaked Webmail Credentials in the Wild.” ACM Internet Measurement Conference, 65–79, 2016.",
+    "publication_date": "2016",
+    "lenses": [
+      "Data",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Original: cited passages read in the university's open copy. Where in source: Pp. 1, 8, 9 and 12 of the open copy. Limit: Decoy accounts, not real users. Few places of advertisement. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S08",
+    "title": "How Effective Is Multifactor Authentication at Deterring Cyberattacks",
+    "url": "https://doi.org/10.48550/arXiv.2305.00945",
+    "description": "CS010 v1.2.1 reference [12]. Meyer, L. A., Romero, S., Bertoli, G., Burt, T., Weinert, A., and Lavista Ferres, J. “How Effective Is Multifactor Authentication at Deterring Cyberattacks?” arXiv:2305.00945, 2023.",
+    "publication_date": "2023",
+    "lenses": [
+      "Technology",
+      "Data"
+    ],
+    "type": "Preprint",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Original: read in full. Where in source: Abstract; secs. 3 and 4. Limit: Preprint. Authors worked for the vendor whose customers were studied. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S09",
+    "title": "Evaluating Login Challenges as a Defense Against Account Takeover",
+    "url": "https://doi.org/10.1145/3308558.3313481",
+    "description": "CS010 v1.2.1 reference [13]. Doerfler, P., Thomas, K., Marincenko, M., et al. “Evaluating Login Challenges as a Defense Against Account Takeover.” The World Wide Web Conference, 372–382, 2019.",
+    "publication_date": "2019",
+    "lenses": [
+      "People",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Original: cited passages read. Where in source: Abstract; Table 3, sixth page; Table 5, eighth page. Limit: One provider. Results depend on the attackers of the time. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S10",
+    "title": "O Single Sign-Off, Where Art Thou? An Empirical Analysis of Single Sign-On Account Hijacking and Session Management on the Web",
+    "url": "https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-ghasemisharif_0.pdf",
+    "description": "CS010 v1.2.1 reference [14]. Ghasemisharif, M., Ramesh, A., Checkoway, S., Kanich, C., and Polakis, J. “O Single Sign-Off, Where Art Thou? An Empirical Analysis of Single Sign-On Account Hijacking and Session Management on the Web.” USENIX Security Symposium, 2018.",
+    "publication_date": "2018",
+    "lenses": [
+      "Data",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Original: cited passages read. Where in source: Table 2, p. 10; p. 11. Limit: Services as they stood in 2018: 29 websites and 66 iOS apps. Starts from a stolen Facebook session. The researchers used their own accounts. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S11",
+    "title": "Using Computer Behavior Profiles to Differentiate between Users in a Digital Investigation",
+    "url": "https://commons.erau.edu/cgi/viewcontent.cgi?article=1349&context=adfsl",
+    "description": "CS010 v1.2.1 reference [15]. Gupta, S., and Rogers, M. “Using Computer Behavior Profiles to Differentiate between Users in a Digital Investigation.” Annual ADFSL Conference on Digital Forensics, Security and Law, 2016.",
+    "publication_date": "2016",
+    "lenses": [
+      "People",
+      "Data",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Original: cited passages read. Where in source: Pp. 42-44. Limit: Sixty participants, one controlled setting, set tasks. The figure comes from the half of the group used for testing. Offered as a preliminary aid to investigators, not as proof of identity. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S12",
+    "title": "Evaluating Behavioral Biometrics for Continuous Authentication: Challenges and Metrics",
+    "url": "https://doi.org/10.1145/3052973.3053032",
+    "description": "CS010 v1.2.1 reference [16]. Eberz, S., Rasmussen, K. B., Lenders, V., and Martinovic, I. “Evaluating Behavioral Biometrics for Continuous Authentication: Challenges and Metrics.” ACM Asia Conference on Computer and Communications Security, 386–399, 2017.",
+    "publication_date": "2017",
+    "lenses": [
+      "People",
+      "Data",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Original: cited passages read in the university's open copy. Where in source: Abstract; Figure 9 and sec. 5, p. 10. Limit: Reviews 25 papers and tests 16 data sets. The 63 and 81 percent figures are the largest effects reported, and the body of the paper gives about 80 for the second. They are not correction factors. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S13",
+    "title": "An Intrusion-Detection Model",
+    "url": "https://doi.org/10.1109/TSE.1987.232894",
+    "description": "CS010 v1.2.1 reference [17]. Denning, D. E. “An Intrusion-Detection Model.” IEEE Transactions on Software Engineering, SE-13(2), 222–232, 1987.",
+    "publication_date": "1987",
+    "lenses": [
+      "Data",
+      "Technology"
+    ],
+    "type": "Journal article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Original: cited passages read in the author's copy. Where in source: Pp. 1-2 of the open copy. Limit: A model, not a measurement. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S33",
+    "title": "A Large-Scale Analysis of Attacker Activity in Compromised Enterprise Accounts",
+    "url": "https://doi.org/10.1007/978-3-030-59621-7_1",
+    "description": "CS010 v1.2.1 reference [18]. Shah, N., Ho, G., Schweighauser, M., Ibrahim, M., Cidon, A., and Wagner, D. “A Large-Scale Analysis of Attacker Activity in Compromised Enterprise Accounts.” Communications in Computer and Information Science, 3–27, 2020.",
+    "publication_date": "2020",
+    "lenses": [
+      "Data",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Original: cited passages read in the authors' open manuscript (arXiv:2007.14030). Where in source: Secs. 3.1-3.3; Appendix A.2, Tables 2 and 3. Limit: Customers of one vendor. Small hand-checked sample. Counts are used here because the paper's stated false-positive rate does not follow from its own table. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S34",
+    "title": "Understanding Users' Interaction with Login Notifications",
+    "url": "https://doi.org/10.1145/3613904.3642823",
+    "description": "CS010 v1.2.1 reference [19]. Markert, P., Lassak, L., Golla, M., and Dürmuth, M. “Understanding Users' Interaction with Login Notifications.” CHI Conference on Human Factors in Computing Systems, 1–17, 2024.",
+    "publication_date": "2024",
+    "lenses": [
+      "People",
+      "Technology"
+    ],
+    "type": "Article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Original: cited passages read in the authors' open manuscript (arXiv:2212.07316). Where in source: Results; Limitations. Limit: 229 participants in the United States, using accounts made for the study. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S14",
+    "title": "Bates and Others v Post Office Limited (No. 6: Horizon Issues)",
+    "url": "https://www.judiciary.uk/wp-content/uploads/2019/12/bates-v-post-office-judgment.pdf",
+    "description": "CS010 v1.2.1 reference [20]. Bates and Others v Post Office Limited (No. 6: Horizon Issues) [2019] EWHC 3408 (QB), High Court of Justice, 16 December 2019.",
+    "publication_date": "2019-12-16",
+    "lenses": [
+      "People",
+      "Governance",
+      "Data",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Paras. 994-1030 read in the original; other parts through an automated summary. Where in source: Paras. 968-978 (faults); 973 (no alert); 993-997 (data held elsewhere); 1003-1016 (remote access, appearance of entries, logs, 2,175 uses, effect); 1018-1024 (disputes, incorrect figures). Limit: A civil judgment on fifteen agreed issues. It did not decide the cause of each person's losses. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S15",
+    "title": "Recommendations for the Probity of Computer Evidence",
+    "url": "https://doi.org/10.14296/deeslr.v18i0.5240",
+    "description": "CS010 v1.2.1 reference [21]. Marshall, P., Christie, J., Ladkin, P. B., et al. “Recommendations for the Probity of Computer Evidence.” Digital Evidence and Electronic Signature Law Review, 18, 2021.",
+    "publication_date": "2021",
+    "lenses": [
+      "Governance",
+      "Data"
+    ],
+    "type": "Journal article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Cited passages returned by an automated reading of the full text. Where in source: P. 24 and notes 26 and 29. Limit: The authors argue for reform. One acted as a lawyer in related litigation. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S16",
+    "title": "The Post Office Horizon IT Scandal and the Presumption of the Dependability of Computer Evidence",
+    "url": "https://doi.org/10.14296/deeslr.v17i0.5226",
+    "description": "CS010 v1.2.1 reference [22]. Christie, J. “The Post Office Horizon IT Scandal and the Presumption of the Dependability of Computer Evidence.” Digital Evidence and Electronic Signature Law Review, 17, 49–70, 2020.",
+    "publication_date": "2020",
+    "lenses": [
+      "Governance",
+      "Data"
+    ],
+    "type": "Journal article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Cited passage returned by an automated reading of the full text; opening pages read in the original. Where in source: P. 51. Limit: Commentary by a software testing consultant. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S17",
+    "title": "Hamilton and Others v Post Office Limited",
+    "url": "https://caselaw.nationalarchives.gov.uk/ewca/crim/2021/577",
+    "description": "CS010 v1.2.1 reference [23]. Hamilton and Others v Post Office Limited [2021] EWCA Crim 577, Court of Appeal (Criminal Division), 23 April 2021.",
+    "publication_date": "2021-04-23",
+    "lenses": [
+      "People",
+      "Governance",
+      "Data"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Selected paragraphs read in the original; other parts through an automated summary. Where in source: Paras. 1, 13-20 (system, stance); 50 (Legacy Horizon); 77 (three exceptions); 127, 137 and 148 (two grounds); 447 (results). Limit: Forty-two appeals. Later appeals and legislation were not reviewed. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S35",
+    "title": "Post Office Horizon IT Inquiry Report, Volume 1",
+    "url": "https://www.postofficehorizoninquiry.org.uk/inq00002037-volume-1-post-office-horizon-it-inquirys-final-report",
+    "description": "CS010 v1.2.1 reference [24]. Post Office Horizon IT Inquiry. Report, Volume 1. INQ00002037. Chair: Sir Wyn Williams. July 2025.",
+    "publication_date": "2025-07",
+    "lenses": [
+      "People",
+      "Governance"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Original: cited passages read. Where in source: Paras. 1.5-1.9; 3.3 and notes 15-16; 3.12; 3.22-3.27. Limit: Deals with harm and redress. Draws on witness accounts that were not all tested. Makes no finding of civil or criminal liability. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S36",
+    "title": "End of Year Newsletter: Review of the Post Office Horizon Inquiry in 2026",
+    "url": "https://www.postofficehorizoninquiry.org.uk/news/end-year-newsletter-review-post-office-horizon-inquiry-2026-1",
+    "description": "CS010 v1.2.1 reference [25]. Post Office Horizon IT Inquiry. End of Year Newsletter: Review of the Post Office Horizon Inquiry in 2026. 22 December 2026.",
+    "publication_date": "2026-12-22",
+    "lenses": [
+      "Governance"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Original: cited passages read. Where in source: Passage on the remaining volumes. Limit: A statement of progress. It will go out of date. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S18",
+    "title": "Twitter Investigation Report",
+    "url": "https://www.dfs.ny.gov/reports-and-publications/other-reports/Twitter_Report",
+    "description": "CS010 v1.2.1 reference [26]. New York State Department of Financial Services. Twitter Investigation Report. 14 October 2020.",
+    "publication_date": "2020-10-14",
+    "lenses": [
+      "People",
+      "Governance",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Original: pages 5, 6 and 16 read; other parts through an automated summary. Where in source: Pp. 5-6 (calls, false page, prompts, no knowing help, reports by employees); p. 16 (second factor); Phase Three; Twitter’s Response. Limit: Written by a regulator that recommends new regulation. It does not say who held every phone. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S19",
+    "title": "Unauthorized Access to Okta's Support Case Management System: Root Cause and Remediation",
+    "url": "https://sec.okta.com/articles/2023/11/unauthorized-access-oktas-support-case-management-system-root-cause/",
+    "description": "CS010 v1.2.1 reference [27]. Bradbury, D. “Unauthorized Access to Okta's Support Case Management System: Root Cause and Remediation.” Okta Security, 3 November 2023.",
+    "publication_date": "2023-11-03",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Read in the original. Where in source: Executive summary; investigation timeline; remediation tasks. Limit: The company's account of its own incident. Later statements were not reviewed. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S20",
+    "title": "How Cloudflare Mitigated Yet Another Okta Compromise",
+    "url": "https://blog.cloudflare.com/how-cloudflare-mitigated-yet-another-okta-compromise/",
+    "description": "CS010 v1.2.1 reference [28]. Cloudflare. “How Cloudflare Mitigated Yet Another Okta Compromise.” 20 October 2023.",
+    "publication_date": "2023-10-20",
+    "lenses": [
+      "Data",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Original: read in full. Where in source: Whole post; second and third paragraphs. Limit: One affected customer's account. It relies on Okta for how the token was taken. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S21",
+    "title": "Midnight Blizzard: Guidance for Responders on Nation-State Attack",
+    "url": "https://www.microsoft.com/en-us/security/blog/2024/01/25/midnight-blizzard-guidance-for-responders-on-nation-state-attack/",
+    "description": "CS010 v1.2.1 reference [29]. Microsoft Threat Intelligence. “Midnight Blizzard: Guidance for Responders on Nation-State Attack.” 25 January 2024, updated February 2024.",
+    "publication_date": "2024-01-25",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Original: read in full, apart from linked pages. Where in source: Observed activity and techniques; Defense and protection guidance. Limit: The company's account of its own incident. It reports attribution made by governments. Later disclosures were not reviewed. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S22",
+    "title": "The Confused Deputy (or Why Capabilities Might Have Been Invented)",
+    "url": "https://doi.org/10.1145/54289.871709",
+    "description": "CS010 v1.2.1 reference [30]. Hardy, N. “The Confused Deputy (or Why Capabilities Might Have Been Invented).” ACM SIGOPS Operating Systems Review, 22(4), 36–38, 1988.",
+    "publication_date": "1988",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ],
+    "type": "Journal article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Original: read in full. Where in source: Whole article. Limit: A short account of one design flaw. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S23",
+    "title": "Review of the Attacks Associated with Lapsus$ and Related Threat Groups",
+    "url": "https://www.cisa.gov/sites/default/files/2023-08/CSRB_Lapsus%24_508c.pdf",
+    "description": "CS010 v1.2.1 reference [31]. Cyber Safety Review Board. Review of the Attacks Associated with Lapsus$ and Related Threat Groups. U.S. Department of Homeland Security, 24 July 2023.",
+    "publication_date": "2023-07-24",
+    "lenses": [
+      "People",
+      "Governance",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Full text consulted through an automated summary of the document, in three parts. Where in source: Pp. iv-v; help desks p. 6; moved numbers and repeated prompts p. 7; insiders and access brokers p. 8; limits pp. iii and vi; Appendix A, pp. 44-45. Limit: Four of twelve targeted organizations declined to take part and two did not reply. The Board preferred primary sources and named secondary ones. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S24",
+    "title": "The Trojan Horse Defense in Cybercrime Cases",
+    "url": "https://digitalcommons.law.scu.edu/cgi/viewcontent.cgi?article=1370&context=chtlj",
+    "description": "CS010 v1.2.1 reference [32]. Brenner, S. W., Carrier, B., and Henninger, J. “The Trojan Horse Defense in Cybercrime Cases.” Santa Clara Computer and High Technology Law Journal, 21, 2004.",
+    "publication_date": "2004",
+    "lenses": [
+      "Governance",
+      "Data",
+      "Technology"
+    ],
+    "type": "Journal article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Original: pages 7 to 10 read; other parts through an automated extraction. Where in source: Pp. 7-10; pp. 3-6, 11, 13-14 and 19-22 through extraction. Limit: Early cases. Law and forensic practice have changed. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S37",
+    "title": "The Analysis of Competing Hypotheses and Expert Witness Testimony: Counteracting Adversarial Allegiance in Witness Credibility Assessments",
+    "url": "https://doi.org/10.1371/journal.pone.0346891",
+    "description": "CS010 v1.2.1 reference [33]. Otzipka, J., and Volbert, R. “The Analysis of Competing Hypotheses and Expert Witness Testimony: Counteracting Adversarial Allegiance in Witness Credibility Assessments?” PLOS One, 21(4), e0346891, 2026.",
+    "publication_date": "2026",
+    "lenses": [
+      "People",
+      "Data"
+    ],
+    "type": "Journal article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Original: cited passages read. Where in source: Participants; Results; Limitations. Limit: Psychologists and students judging a witness statement. Not about accounts or logs. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S38",
+    "title": "Facilitating Falsification: Devil's Advocacy in Dutch Police Investigations",
+    "url": "https://doi.org/10.1007/s11896-026-09847-w",
+    "description": "CS010 v1.2.1 reference [34]. Nieuwkamp, V., Maegherman, E., and Bogaard, G. “Facilitating Falsification: Devil's Advocacy in Dutch Police Investigations.” Journal of Police and Criminal Psychology, 2026.",
+    "publication_date": "2026",
+    "lenses": [
+      "People",
+      "Governance"
+    ],
+    "type": "Journal article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Abstract and introduction read in the original. Where in source: Abstract; Introduction. Limit: Groups differed by experience and were not assigned at random. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S39",
+    "title": "Have You Considered the Opposite? A Debiasing Strategy for Judgment in Criminal Investigation",
+    "url": "https://doi.org/10.1177/0032258X211038888",
+    "description": "CS010 v1.2.1 reference [35]. Fahsing, I., Rachlew, A., and May, L. “Have You Considered the Opposite? A Debiasing Strategy for Judgment in Criminal Investigation.” The Police Journal, 96(1), 45–60, 2023.",
+    "publication_date": "2023",
+    "lenses": [
+      "People",
+      "Governance"
+    ],
+    "type": "Journal article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Abstract read in the original; full text not read. Where in source: Abstract. Limit: Counts explanations offered and not correct answers. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S40",
+    "title": "Can SOC Operators Explain Their Decisions While Triaging Alarms? A Real-World Study",
+    "url": "https://doi.org/10.48550/arXiv.2604.22001",
+    "description": "CS010 v1.2.1 reference [36]. Moosmann, J., Pekaric, I., and Apruzzese, G. “Can SOC Operators Explain Their Decisions While Triaging Alarms? A Real-World Study.” arXiv:2604.22001, 2026.",
+    "publication_date": "2026",
+    "lenses": [
+      "People",
+      "Data",
+      "Technology"
+    ],
+    "type": "Preprint",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Original: cited passages read. Where in source: Results for RQ1; Limitations. Limit: Preprint. Twelve analysts in one center. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S26",
+    "title": "Security and Privacy Controls for Information Systems and Organizations, Revision 5, Release 5.2.0",
+    "url": "https://doi.org/10.6028/NIST.SP.800-53r5",
+    "description": "CS010 v1.2.1 reference [37]. National Institute of Standards and Technology. Security and Privacy Controls for Information Systems and Organizations. SP 800-53 Revision 5, Release 5.2.0.",
+    "publication_date": null,
+    "lenses": [
+      "Governance",
+      "Data",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Text of the cited controls read in the official catalog. Where in source: AU-3; AU-10; AC-6(9). Limit: Controls must be tailored. Citing one here is not a compliance claim. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S27",
+    "title": "OAuth 2.0 Demonstrating Proof of Possession (DPoP)",
+    "url": "https://doi.org/10.17487/RFC9449",
+    "description": "CS010 v1.2.1 reference [38]. Fett, D., Campbell, B., Bradley, J., Lodderstedt, T., Jones, M., and Waite, D. OAuth 2.0 Demonstrating Proof of Possession (DPoP). RFC 9449, Internet Engineering Task Force, September 2023.",
+    "publication_date": "2023-09",
+    "lenses": [
+      "Governance",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Original: sections 1 to 4 and parts of 5 to 7 of the published standard read. Where in source: Secs. 1, 2 and 4. Limit: Specifies one mechanism. Adoption was not examined. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S28",
+    "title": "Incident Response Recommendations and Considerations for Cybersecurity Risk Management",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
+    "description": "CS010 v1.2.1 reference [39]. Nelson, A., Rekhi, S., Souppaya, M., and Scarfone, K. Incident Response Recommendations and Considerations for Cybersecurity Risk Management. NIST SP 800-61 Revision 3, April 2025. · Cited URL: https://doi.org/10.6028/NIST.SP.800-61r3 · Existing public citation reused (CASE001-S05).",
+    "publication_date": "2025-04",
+    "lenses": [
+      "People",
+      "Governance",
+      "Technology"
+    ],
+    "type": "Primary evidence",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Full text consulted through an automated summary of the document, first 100,000 characters. Where in source: Discussion of roles and authority. Limit: Guidance, not measurement. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S29",
+    "title": "The Law Commission Presumption Concerning the Dependability of Computer Evidence",
+    "url": "https://doi.org/10.14296/deeslr.v17i0.5143",
+    "description": "CS010 v1.2.1 reference [40]. Ladkin, P. B., Littlewood, B., Thimbleby, H., and Thomas, M. “The Law Commission Presumption Concerning the Dependability of Computer Evidence.” Digital Evidence and Electronic Signature Law Review, 17, 1–14, 2020.",
+    "publication_date": "2020",
+    "lenses": [
+      "Governance",
+      "Data"
+    ],
+    "type": "Journal article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Original: pages 1 and 2 read. Where in source: Pp. 1-2. Limit: An argument by its authors. The present state of the law was not checked. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S41",
+    "title": "The Post Office Scandal in the United Kingdom: Mental Health and Social Experiences of Wrongly Convicted and Wrongly Accused Individuals",
+    "url": "https://doi.org/10.1111/lcrp.12247",
+    "description": "CS010 v1.2.1 reference [41]. Growns, B., Kukucka, J., Moorhead, R., and Helm, R. K. “The Post Office Scandal in the United Kingdom: Mental Health and Social Experiences of Wrongly Convicted and Wrongly Accused Individuals.” Legal and Criminological Psychology, 29(1), 17–31, 2024.",
+    "publication_date": "2024",
+    "lenses": [
+      "People",
+      "Governance"
+    ],
+    "type": "Journal article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Abstract read in the original; full text not read; figures also checked against the university's announcement. Where in source: Abstract. Limit: One hundred and one respondents. No comparison group. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
+  },
+  {
+    "case_id": "010",
+    "source_id": "CASE010-S42",
+    "title": "Psychological Impact of Being Wrongfully Accused of Criminal Offences: A Systematic Literature Review",
+    "url": "https://doi.org/10.1177/0025802420949069",
+    "description": "CS010 v1.2.1 reference [42]. Brooks, S. K., and Greenberg, N. “Psychological Impact of Being Wrongfully Accused of Criminal Offences: A Systematic Literature Review.” Medicine, Science and the Law, 61(1), 44–54, 2021.",
+    "publication_date": "2021",
+    "lenses": [
+      "People",
+      "Governance"
+    ],
+    "type": "Journal article",
+    "visibility": "public",
+    "publication_status": "approved",
+    "status": "Consultation reported in CS010 v1.2.1 Appendix B: Original: cited passages read. Where in source: Results; Limitations. Limit: Twenty papers, many small. One person did the screening. Public citation/URL transcribed; publisher identity or access not independently rechecked in this registration."
   }
 ]
